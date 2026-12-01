@@ -1,0 +1,14 @@
+{
+  "title": "Christmas Lights vs A Boss | Beyond Orbit",
+  "caption": [
+    "The Christmas Sleigh's laser is a string of Christmas lights. This crystal boss got angry and still went down. Beyond Orbit winter update, now on Google Play."
+  ],
+  "hashtags": [
+    "spaceshooter",
+    "mobilegame",
+    "bossfight",
+    "beyondorbit",
+    "christmaslights"
+  ],
+  "verified": "ItemDatabase.gd id 11 'Christmas Sleigh' (event christmas_2026); event_ships.gd SHIPS[11] skin 'sleigh', claim_until 2026-12-31T23:59:59; csv SLEIGH_CLAIM_BODY 'fly Santa's sleigh with bauble guns, gift missiles, Christmas lights and Santa's sack. Claim it before December 31 and it stays yours forever.'; ship_weapons.gd:647-648 _draw_xmas_lights (sleigh laser = Christmas lights); boss.gd BOSS_PHASE 'IT'S GETTING ANGRY!' is the game's own banner. Footage 2026-12-02_sleigh_lights.mp4."
+}

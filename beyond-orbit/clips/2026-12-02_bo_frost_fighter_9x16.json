@@ -1,0 +1,14 @@
+{
+  "title": "120 Gifts Unlock This Ship | Beyond Orbit",
+  "caption": [
+    "The Winter Trail: collect gifts floating in space. 20 gifts unlock a snowflake trail, 60 the Frost Pilot title with a gold frame and 120 the Frost Fighter. Ends December 31. Beyond Orbit, now on Google Play."
+  ],
+  "hashtags": [
+    "spaceshooter",
+    "mobilegame",
+    "christmasgaming",
+    "beyondorbit",
+    "newship"
+  ],
+  "verified": "winter_event.gd THRESHOLDS [20, 60, 120], REWARD_TRAIL snowflake trail, REWARD_TITLE Frost Pilot + gold frame, REWARD_SHIP FROST_FIGHTER_ID 12, UNTIL_UTC 2026-12-31T23:59:59; csv WTRAIL_REWARD_* ('SNOWFLAKE TRAIL', 'FROST PILOT + GOLD FRAME', 'FROST FIGHTER'), WTRAIL_HOW_FLOAT 'Gifts float in space', ITEM_SHIP_12_NAME 'Frost Fighter'; snow_trail.gd (trail_style 'snow'). Capture state = all three rewards claimed (120 gifts). Footage 2026-12-02_frost_fighter.mp4."
+}

@@ -1,0 +1,14 @@
+{
+  "title": "It's Snowing In Space | Beyond Orbit",
+  "caption": [
+    "The winter update adds the Aurora Expanse: snow drifts through space, the asteroids are ice and gifts float around for the Winter Trail. Beyond Orbit, now on Google Play."
+  ],
+  "hashtags": [
+    "spaceshooter",
+    "mobilegame",
+    "christmasgaming",
+    "beyondorbit",
+    "snow"
+  ],
+  "verified": "biome_map.gd AURORA 6 (winter region, 22 % of zones during the event); csv DISC_BIOME_AURORA 'Aurora Expanse'; snow_layer.gd (snowfall in the winter region, starfield.gd:317); asteroid.gd ice (ice_asteroid_1-3.png, main.gd:1394 chunk_biome == AURORA); gift_pickup.gd + main.gd:1538 gifts 3x in Aurora (WTRAIL_HOW_AURORA). Capture log: in_aurora biome=6. Footage 2026-12-02_aurora.mp4."
+}

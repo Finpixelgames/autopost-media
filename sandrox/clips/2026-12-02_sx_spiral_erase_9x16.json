@@ -1,0 +1,14 @@
+{
+  "title": "Tap The Spiral, New Color",
+  "caption": [
+    "Purple spiral, one tap of ERASE COLOR, turquoise spiral. What color would you hope for underneath? SANDROX: Sand Vacuum, free on Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "oddlysatisfying",
+    "mobilegame",
+    "relaxinggames",
+    "sandrox"
+  ],
+  "verified": "SANDROX 1.4.8 koneella kaapattu 2026-12-01 (take spiral, hiekkalaatikko): game.gd:143 ERASE COLOR 'Tap a color to dig it away and reveal the sand below'; main.gd:1700-1705 'TAP A COLOR TO ERASE', _erase_at -> toast '%s ERASED' (kuvassa PURPLE ERASED); tool_fx.gd run_erase aalto napautuskohdasta."
+}

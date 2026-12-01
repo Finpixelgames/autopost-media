@@ -1,0 +1,14 @@
+{
+  "title": "Don't Mix The Colors...",
+  "caption": [
+    "So close. Three perfect waves, then the wrong color went in the bottle. Have you ever mixed them up? SANDROX: Sand Vacuum, free on Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "fail",
+    "mobilegame",
+    "relaxinggames",
+    "sandrox"
+  ],
+  "verified": "SANDROX 1.4.8 koneella kaapattu 2026-12-01 (take wrong, tilauspeli, uusi vuoro): lappu DEEP ORDER keltainen + pinkki (order_ticket.gd:226); botti imee punaista, jota lappu ei pyydä; game.gd:67 PASS_MATCH 0.7, match 0.475 -> main.gd:1531 'WRONG MIX · %d%% · SPARE BOTTLE USED' (kuvassa 48 %), pullo hylätään (bottle_view reject). Pinta värjätty ennen kuvaa REPAINTilla."
+}

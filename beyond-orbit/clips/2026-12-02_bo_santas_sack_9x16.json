@@ -1,0 +1,14 @@
+{
+  "title": "Santa's Sack vs A Planet | Beyond Orbit",
+  "caption": [
+    "On the Christmas Sleigh the Planet Destroyer is Santa's sack. One throw and the whole planet bursts into confetti and presents. Claim the sleigh before December 31. Beyond Orbit, now on Google Play."
+  ],
+  "hashtags": [
+    "spaceshooter",
+    "mobilegame",
+    "christmasgaming",
+    "beyondorbit",
+    "planetdestroyer"
+  ],
+  "verified": "ItemDatabase.gd id 11 'Christmas Sleigh' (event christmas_2026); event_ships.gd SHIPS[11] skin 'sleigh', claim_until 2026-12-31T23:59:59; csv SLEIGH_CLAIM_BODY 'fly Santa's sleigh with bauble guns, gift missiles, Christmas lights and Santa's sack. Claim it before December 31 and it stays yours forever.'; planet_destroyer_bolt.gd:40 _sack (sack.png), :121 planet.take_damage(planet.health) = one hit destroys the planet, :137 explosion.gifts = _sack; explosion_effect.gd _draw_gifts (confetti + presents). Footage 2026-12-02_sleigh_sack.mp4 (HUD hidden in this take)."
+}

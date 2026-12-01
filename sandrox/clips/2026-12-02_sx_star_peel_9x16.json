@@ -1,0 +1,14 @@
+{
+  "title": "One Tap, Whole Layer Gone",
+  "caption": [
+    "Draw a star in the sand, then one tap of PEEL takes the whole box one layer deeper. SANDROX: Sand Vacuum, free on Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "sandart",
+    "mobilegame",
+    "relaxinggames",
+    "sandrox"
+  ],
+  "verified": "SANDROX 1.4.8 koneella kaapattu 2026-12-01 (capture/director.gd take star, hiekkalaatikko): game.gd:142 PEEL 'Whole box one layer deeper'; main.gd:1691-1699 run_peel + _sim.advance_cells(-1), toast PEELED; main.gd:1687 hiekkalaatikossa työkalut ilmaisia. Tähti imuroitu yhdellä vedolla, pinta värjätty ennen kuvaa REPAINTilla (game.gd:145)."
+}

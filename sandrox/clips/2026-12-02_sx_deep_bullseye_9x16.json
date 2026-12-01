@@ -1,0 +1,14 @@
+{
+  "title": "The Red Is Under The Sand",
+  "caption": [
+    "Deep order: one color is still under the sand. Dig for it, then ship a perfect bottle. Deep orders pay extra. SANDROX: Sand Vacuum, free on Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "puzzlegame",
+    "mobilegame",
+    "relaxinggames",
+    "sandrox"
+  ],
+  "verified": "SANDROX 1.4.8 koneella kaapattu 2026-12-01 (take deep, tilauspeli, uusi vuoro): game.gd:90-96 piilotilaus (TIER_DEEP, DEEP_PAY_BONUS 4) ja main.gd:1558 'A deep order needs one color that's still under the sand. Dig down to find it. Deep orders pay extra.'; order_ticket.gd:226 DEEP ORDER; game.gd:636 perfect match >= 0.995 -> main.gd:1485 PERFECT BOTTLE! (kuvassa, lappu 100 %, +8). Lavastus: lappu asetettu pelin omalla rakenteella, pinta värjätty REPAINTilla ja pullossa 18 % keltaista ennen kuvaa (pullon täyttö vaatisi enemmän hiekkaa kuin yksi kuvio)."
+}

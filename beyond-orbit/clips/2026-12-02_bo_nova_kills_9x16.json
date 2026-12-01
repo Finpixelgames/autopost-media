@@ -1,0 +1,14 @@
+{
+  "title": "Every Kill Explodes | Beyond Orbit",
+  "caption": [
+    "New rare level up card: Nova Kills. Destroyed enemies explode and damage those nearby, so one kill tears through the whole squad. Beyond Orbit winter update, now on Google Play."
+  ],
+  "hashtags": [
+    "spaceshooter",
+    "mobilegame",
+    "roguelite",
+    "beyondorbit",
+    "explosions"
+  ],
+  "verified": "run_cards.gd on_kill: CardFx.nova + damage to enemies within nova_radius 90/110/130 px (nova_frac 25/35/45 % of killed max HP), called from enemy._start_explosion(by_player); csv RUNCARD_NOVA_NAME 'Nova Kills', RUNCARD_NOVA_DESC 'Destroyed enemies explode and damage those nearby.' Card picked in the game's own window at 22.03 s (3/3). Footage 2026-12-02_nova.mp4. NOT claimed: endless chain reaction (_in_hook blocks nested novas)."
+}

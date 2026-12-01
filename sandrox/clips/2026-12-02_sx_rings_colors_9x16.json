@@ -1,0 +1,14 @@
+{
+  "title": "Three Rings, Three Colors",
+  "caption": [
+    "Once, twice, three times. Every pass digs one layer deeper: three rings, three colors. SANDROX: Sand Vacuum, free on Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "sandart",
+    "mobilegame",
+    "relaxinggames",
+    "sandrox"
+  ],
+  "verified": "SANDROX 1.4.8 koneella kaapattu 2026-12-01 (take rings, hiekkalaatikko): vacuum.gd:317-319 värilukko (imu ottaa aloituskohdan värin) + vacuum_reveal kuorii yhden kerroksen vedolla -> sama rengas uudelleen = kerros syvemmälle; strata.gd kerrosvärit; hiekkalaatikon pullo täyttyy -> main.gd:1441 BOTTLE DONE (kuvassa). Hiekka arvottu pelin omalla siemenellä niin, että alla on kirkkaita värejä."
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Pick A Color, Any Color",
+  "caption": [
+    "Zigzag the sand, then REPAINT the whole layer any color you like. Which one would you pick? Comment below. SANDROX: Sand Vacuum, free on Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "colors",
+    "mobilegame",
+    "relaxinggames",
+    "sandrox"
+  ],
+  "verified": "SANDROX 1.4.8 koneella kaapattu 2026-12-01 (take zigzag, hiekkalaatikko): game.gd:145 REPAINT 'Pick a color for the biggest layer'; main.gd:1753-1777 _apply_repaint värjää suurimman näkyvän kerroksen; repaint_panel.gd 12 värin valitsin + PAINT; kuvassa REPAINTED PINK / PURPLE."
+}

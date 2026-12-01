@@ -1,0 +1,14 @@
+{
+  "title": "It Shoots Christmas Baubles | Beyond Orbit",
+  "caption": [
+    "The Christmas Sleigh is a real ship in Beyond Orbit and its guns fire Christmas baubles. Claim it before December 31 and it stays yours forever. Now on Google Play."
+  ],
+  "hashtags": [
+    "spaceshooter",
+    "mobilegame",
+    "christmasgaming",
+    "beyondorbit",
+    "santasleigh"
+  ],
+  "verified": "ItemDatabase.gd id 11 'Christmas Sleigh' (event christmas_2026); event_ships.gd SHIPS[11] skin 'sleigh', claim_until 2026-12-31T23:59:59; csv SLEIGH_CLAIM_BODY 'fly Santa's sleigh with bauble guns, gift missiles, Christmas lights and Santa's sack. Claim it before December 31 and it stays yours forever.'; mg_bullet_batch.gd skin 'sleigh' = bauble.png 6 colours (:26, :295-302). Footage 2026-12-02_sleigh_mg.mp4 (own capture, 1.1.22 code, isolated APPDATA, --qa)."
+}

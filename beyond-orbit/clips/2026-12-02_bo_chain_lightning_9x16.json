@@ -1,0 +1,14 @@
+{
+  "title": "Lightning Jumps Enemy To Enemy | Beyond Orbit",
+  "caption": [
+    "New rare level up card: Chain Lightning. Every 4th hit jumps to nearby enemies, so a whole pirate squad lights up at once. Beyond Orbit winter update, now on Google Play."
+  ],
+  "hashtags": [
+    "spaceshooter",
+    "mobilegame",
+    "roguelite",
+    "beyondorbit",
+    "chainlightning"
+  ],
+  "verified": "run_cards.gd CHAIN_EVERY 4, CHAIN_RANGE 250, chain_jumps 2/3/4, rare card from level 3; csv RUNCARD_CHAIN_NAME 'Chain Lightning', RUNCARD_CHAIN_DESC 'Every 4th hit jumps to nearby enemies.', RUNCARD_RARE; card_fx.gd zap. Card window = run_progress._show_card_modal (game UI). Footage 2026-12-02_chain.mp4."
+}
