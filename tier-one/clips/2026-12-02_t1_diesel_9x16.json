@@ -1,0 +1,14 @@
+{
+  "title": "30 years fixing everyone else's ride | TIER ONE",
+  "caption": [
+    "Fighter card game lore: Diesel spent thirty years in other people's engines while his own bike sat untouched. He needed something that hit back. Passive: Wrench Breaker, guard breaks deal 1.9x instead of 1.5x."
+  ],
+  "hashtags": [
+    "fighterfiles",
+    "mechanic",
+    "cardgame",
+    "mobilegame",
+    "tierone"
+  ],
+  "verified": "story lines condensed from characters.bio (migrations 197/205/215); type, passive and special from 217_combat_v2.sql; Special 2x + unblockable (217), showstopper 2.3x; art: ComfyUI FLUX.2 Klein with the game's characters_fullbody art as reference + game art; no other claims."
+}

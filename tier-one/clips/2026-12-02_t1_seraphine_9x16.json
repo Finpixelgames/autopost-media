@@ -1,0 +1,14 @@
+{
+  "title": "Something is swallowing her kingdom | TIER ONE",
+  "caption": [
+    "Fighter card game lore: something black and shapeless is swallowing Seraphine's kingdom. She followed its trail to this world. Her Special, Queen's Verdict, deals 2.3x damage and can't be blocked."
+  ],
+  "hashtags": [
+    "fighterfiles",
+    "darkfantasy",
+    "cardgame",
+    "mobilegame",
+    "tierone"
+  ],
+  "verified": "story lines condensed from characters.bio (migrations 197/205/215); type, passive and special from 217_combat_v2.sql; Special 2x + unblockable (217), showstopper 2.3x; art: ComfyUI FLUX.2 Klein with the game's characters_fullbody art as reference + game art; no other claims."
+}

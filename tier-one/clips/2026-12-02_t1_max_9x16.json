@@ -1,0 +1,14 @@
+{
+  "title": "Too dangerous to ride? He rides it. | TIER ONE",
+  "caption": [
+    "Fighter card game lore: Max skates the drainage canals everyone else calls too dangerous to ride. The arena is just one more spot to land the impossible. Passive: Hype Man, when he is knocked out, his allies gain 20 meter."
+  ],
+  "hashtags": [
+    "fighterfiles",
+    "skateboarding",
+    "cardgame",
+    "mobilegame",
+    "tierone"
+  ],
+  "verified": "story lines condensed from characters.bio (migrations 197/205/215); type, passive and special from 217_combat_v2.sql; Special 2x + unblockable (217), showstopper 2.3x; art: ComfyUI FLUX.2 Klein with the game's characters_fullbody art as reference + game art; no other claims."
+}
