@@ -1,0 +1,15 @@
+{
+  "title": "Wait for the last pop",
+  "caption": [
+    "The final blocks of a level in Cubbles: Bubble Cube Puzzle. Every bubble pops the first block of its color in each row it passes, until the cube is gone. Cubbles: Bubble Cube Puzzle is in closed testing, coming soon to Google Play.",
+    "Wait for the last pop. Cubbles: Bubble Cube Puzzle is in closed testing, coming soon to Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "oddlysatisfying",
+    "puzzlegame",
+    "cubbles",
+    "gamedev"
+  ],
+  "verified": "Cubbles (suljettu testi) koneella kaapattu 2026-12-05 (marketing/cube-pop/social/2026-12-05_pack, capture/movie_social.gd): botti pelaa pelin omilla funktioilla, väitteet make_pack.py VERIFIOINTI. Ei lavastettuja ruutuja."
+}
