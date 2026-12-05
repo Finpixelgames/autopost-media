@@ -1,0 +1,15 @@
+{
+  "title": "216 Cubes. Pop Them All.",
+  "caption": [
+    "A 6x6x6 cube made of 216 tiny blocks. Every numbered bubble flies around the cube and pops the first block of its color in each row. Spin, launch, pop until nothing is left. Cubbles: Bubble Cube Puzzle, coming soon to Google Play.",
+    "216 cubes. Pop them all. Launch bubbles around the cube, spin it and clear every color. Cubbles: Bubble Cube Puzzle, coming soon to Google Play."
+  ],
+  "hashtags": [
+    "satisfying",
+    "puzzlegame",
+    "mobilegame",
+    "cubbles",
+    "indiedev"
+  ],
+  "verified": "Cubbles (suljettu testi) koneella kaapattu 2026-12-05 (marketing/cube-pop/social/2026-12-05_pack/capture/movie_social.gd): taso 12 = 6x6x6 (216, levels.json), botti pelaa pelin omilla funktioilla, voitto LEVEL 12 COMPLETE! / Cube popped! (hud.gd:688-689). Ei lavastettuja ruutuja."
+}
