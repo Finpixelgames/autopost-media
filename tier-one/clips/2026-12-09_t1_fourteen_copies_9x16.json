@@ -1,0 +1,23 @@
+{
+ "title": "14 copies for one Legendary card",
+ "platform_texts": {
+  "youtube": {
+   "title": "14 copies for one Legendary card",
+   "description": "How promotion works in TIER ONE, shown with Kai:\n1. Common > Uncommon: 2 copies + 500 coins\n2. Uncommon > Rare: 3 copies + 1,500 coins\n3. Rare > Epic: 4 copies + 4,000 coins\n4. Epic > Legendary: 5 copies + 10,000 coins\nLegendary OVR range: 90 to 100.\n\nGrind your own Legendary in TIER ONE, free on Google Play.\n\n#androidgames #gamer #freegames #tierone"
+  },
+  "instagram": {
+   "caption": "The Legendary grind in four steps: 2, 3, 4 and 5 copies of the same fighter, plus 16,000 coins in total. Kai goes from OVR 55 to 96 on the way.\n\nStart collecting: TIER ONE is a free download on Google Play.\n\n#androidgames #gamer #freegames #tierone"
+  }
+ },
+ "hashtags": [
+  "androidgames",
+  "gamer",
+  "freegames",
+  "tierone"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "broad3"
+ },
+ "verified": "lib/models/promotion.dart: rarityOrder common..legendary, promoteCopies 2/3/4/5, promoteCoins 500/1500/4000/10000 (sum 14 copies, 16000 coins), ovrFloor/ovrCap legendary 90-100; 218_economy_v2.sql comment C->U 2+500, U->R 3+1500, R->E 4+4000, E->L 5+10000. Cards: CardFrontFace rendered by capture/render_cards_test.dart (Kai technique, OVR 55/66/76/86/96)."
+}

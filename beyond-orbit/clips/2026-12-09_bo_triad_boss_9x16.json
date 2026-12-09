@@ -1,0 +1,34 @@
+{
+ "title": "It Spins, Then It Dashes | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "It Spins, Then It Dashes | Beyond Orbit",
+   "description": "Boss five in Beyond Orbit has no hull at all, only three pulsing lights in a triangle. The spin speeds up as a warning and then the whole formation dashes at your ship. Learn the rhythm and slide aside.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#spaceshooter #mobilegame #indiegame #gaming #bossfight #bossbattle #androidgames #roguelite #scifi #gamedev #shmup #spacegame #mobilegaming #arcadegame #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Watch the spin. When it gets fast, move. Could you dodge every charge?\n\n#spaceshooter #mobilegame #indiegame #gaming #bossfight #bossbattle #androidgames #roguelite #scifi #gamedev #shmup #spacegame #mobilegaming #arcadegame #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "spaceshooter",
+  "mobilegame",
+  "indiegame",
+  "gaming",
+  "bossfight",
+  "bossbattle",
+  "androidgames",
+  "roguelite",
+  "scifi",
+  "gamedev",
+  "shmup",
+  "spacegame",
+  "mobilegaming",
+  "arcadegame",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "mega"
+ },
+ "verified": "boss.gd type 5 'Triangle Lights' (three pulsing orbs in a triangle formation that spin faster and faster, then dash at the player): TRI_TELEGRAPH 0.8 s, TRI_DASH_SPEED 440, TRI_ATTACK_CYCLE 2.8 s. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_triad.mp4."
+}

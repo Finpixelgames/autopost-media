@@ -1,0 +1,23 @@
+{
+ "title": "This Time Santa Collects | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "This Time Santa Collects | Beyond Orbit",
+   "description": "The day after Christmas on the Christmas Sleigh: a slow lap through the Aurora Expanse, picking up floating gifts for the Winter Trail with the bells ringing all the way.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#videogames #mobilegames #indiedev #beyondorbit"
+  },
+  "instagram": {
+   "caption": "POV: December 26th, the sleigh is out again. Collecting this time.\n\n#videogames #mobilegames #indiedev #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "videogames",
+  "mobilegames",
+  "indiedev",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "broad3"
+ },
+ "verified": "ItemDatabase.gd id 11 'Christmas Sleigh' (event christmas_2026); event_ships.gd SHIPS[11] skin 'sleigh', claim_until 2026-12-31T23:59:59 (claimed ship stays: csv SLEIGH_CLAIM_BODY 'it stays yours forever'); mg_bullet_batch.gd skin sleigh = baubles; gift_pickup.gd (group gift_pickups), csv WTRAIL_HOW_FLOAT 'Gifts float in space', WTRAIL_HOW_AURORA '3x in Aurora Expanse'; sleigh bells = xmas_sleigh_bells engine sound. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_sleighgifts.mp4."
+}

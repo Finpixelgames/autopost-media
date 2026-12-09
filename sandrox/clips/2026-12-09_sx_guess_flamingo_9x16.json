@@ -1,0 +1,25 @@
+{
+ "title": "Wavy Lines, Bright Colors, One Guess",
+ "platform_texts": {
+  "youtube": {
+   "title": "Wavy Lines, Bright Colors, One Guess",
+   "description": "Three things in this level: a wavy vacuum path, a very pink surprise and a REVEALED screen at the end. SANDROX: Sand Vacuum Puzzle, free on Google Play.\n\n#satisfying #asmr #guessthepicture #cozygames #summervibes #sandrox"
+  },
+  "instagram": {
+   "caption": "Three reasons this one is calming: 1. soft wave lines 2. bright summer colors 3. the sand sound. SANDROX on Google Play.\n\n#satisfying #asmr #guessthepicture #cozygames #summervibes #sandrox"
+  }
+ },
+ "hashtags": [
+  "satisfying",
+  "asmr",
+  "guessthepicture",
+  "cozygames",
+  "summervibes",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "niche5"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_flamingo, taso 12 'FLAMINGO'): imuri piirtää kuvion (aaltorivit ylhäältä alas) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: KITTY-sarja (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

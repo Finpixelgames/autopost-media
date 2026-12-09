@@ -1,0 +1,18 @@
+{
+ "title": "Rock paper scissors, but punches",
+ "platform_texts": {
+  "youtube": {
+   "title": "Rock paper scissors, but punches",
+   "description": "Every TIER ONE fighter has a type. Power beats Technique, Technique beats Speed, Speed beats Power. Winning the matchup means 1.2x damage, losing it means 0.85x. Shown with Leo, Freya and Jinx.\n\nTry it free on Google Play: TIER ONE."
+  },
+  "instagram": {
+   "caption": "Challenge: tell me which type you'd main and why. Leo brings Power, Freya brings Technique, Jinx brings Speed. Each one beats one and loses to one.\n\nPick a type in TIER ONE, no price tag on Google Play."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "none"
+ },
+ "verified": "lib/models/fighter_type.dart: power beats technique, technique beats speed, speed beats power, multiplierAgainst 1.2 / 0.85; 217_combat_v2.sql type_mult. Leo (id 59) power, Freya (id 52) technique, Jinx (id 88) speed. Cards rendered from CardFrontFace (epic)."
+}

@@ -1,0 +1,18 @@
+{
+ "title": "A home screen with a spinning cube",
+ "platform_texts": {
+  "youtube": {
+   "title": "A home screen with a spinning cube",
+   "description": "A look around the home screen of Cubbles: Bubble Cube Puzzle. The next level's cube turns on a pedestal, the path below shows the coming levels and the gift waiting at the next Hard one, and the side buttons lead to Daily rewards and the Pop Pass. In December it gets a snowy backdrop.\n\nClosed testing now, coming to Google Play."
+  },
+  "instagram": {
+   "caption": "Home sweet home screen. Next cube on the stage, level path underneath, a little winter snowfall on top. Cubbles is in closed testing ahead of launch."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "none"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): home_page.gd: seuraavan tason kuutio pyörii korokkeella (_build_preview), tasopolku + palkinto seuraavalla Hard-tasolla (_hard_reward, GoalPath), No Ads / Daily / Pop Pass -widgetit, BACKDROPS winter 1.12.-6.1. + Snowfall. Kuvattu QA-tilassa (--qa, eristetty APPDATA, capture/menu_tour.gd): CubeNet.online() = false, joten ei verkkoa eikä kirjoituksia palvelimelle; Ranks/Team näyttävät pelin omaa esimerkkidataa (scripts/menu/demo_data.gd, keksityt nimet), pelaajan nimi testinimi Player2468. "
+}

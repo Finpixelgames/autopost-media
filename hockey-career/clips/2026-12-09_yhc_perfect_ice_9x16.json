@@ -1,0 +1,33 @@
+{
+ "title": "Perfect Ice | Your Hockey Career",
+ "platform_texts": {
+  "youtube": {
+   "title": "Perfect Ice | Your Hockey Career",
+   "description": "Clean at least 95 percent of the rink between periods and PERFECT ICE doubles the reward. Your best score is saved, so there is always a record to beat. Your Hockey Career is free on Google Play and on PC with Google Play Games.\n\n#hockey #mobilegame #yourhockeycareer #icehockey #hockeygame #sportsgame #androidgame #indiegame"
+  },
+  "instagram": {
+   "caption": "Could you hit PERFECT ICE on your first try? Fresh ice shows in the next period too.\n\n#hockey #icehockey #hockeylife #hockeygame #hockeyplayer #hockeyfans #mobilegame #mobilegaming #sportsgame #sportsgames #androidgame #indiegame #gaming #yourhockeycareer"
+  }
+ },
+ "hashtags": [
+  "hockey",
+  "icehockey",
+  "hockeylife",
+  "hockeygame",
+  "hockeyplayer",
+  "hockeyfans",
+  "mobilegame",
+  "mobilegaming",
+  "sportsgame",
+  "sportsgames",
+  "androidgame",
+  "indiegame",
+  "gaming",
+  "yourhockeycareer"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "mega"
+ },
+ "verified": "1.0.44 (71576f6): game.gd RESURF_PERFECT 95.0, resurf_reward x2 at 95%+; match_ui show_resurface_result titles PERFECT ICE / SPOTLESS!, chip 'PERFECT ICE x2', NEW BEST!/BEST, + $reward, COLLECT; GameManager.resurf_best saved; clean ice visible next period (FADE_S 150). Footage h_resurf."
+}

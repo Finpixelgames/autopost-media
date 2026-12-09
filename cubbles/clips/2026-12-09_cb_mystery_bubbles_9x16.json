@@ -1,0 +1,24 @@
+{
+ "title": "Which color is behind the question mark?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Which color is behind the question mark?",
+   "description": "Mystery levels in Cubbles: Bubble Cube Puzzle hide the queue. Only the bubble at the front of each lane shows its color and number, everything behind it is a question mark until it moves up. Do you plan or improvise?\n\nIn closed testing on Android, Google Play release ahead.\n\n#puzzlegame #brainteaser #logicpuzzle #3dpuzzle #mysterybox"
+  },
+  "instagram": {
+   "caption": "Question marks in the queue. On mystery levels you only see the next bubble in each lane, so every launch is a small gamble. How would you play it? Cubbles is in closed testing, launch on Google Play coming.\n\n#puzzlegame #brainteaser #logicpuzzle #3dpuzzle #mysterybox"
+  }
+ },
+ "hashtags": [
+  "#puzzlegame",
+  "#brainteaser",
+  "#logicpuzzle",
+  "#3dpuzzle",
+  "#mysterybox"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "niche5"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): levels.json taso 161 'hidden' = mysteeritaso; docs/MECHANICS.md: ?-kuplat tasolta 121, jonossa näkyy vain kärkikupla. Kuvassa jonojen takarivit '?' (l161 0-12 s)."
+}

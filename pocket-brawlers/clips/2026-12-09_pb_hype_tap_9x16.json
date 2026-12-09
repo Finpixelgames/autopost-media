@@ -1,0 +1,18 @@
+{
+ "title": "Tap the brawl and count the HYPEs",
+ "platform_texts": {
+  "youtube": {
+   "title": "Tap the brawl and count the HYPEs",
+   "description": "Count along: every tap on a fight is a HYPE, a little bonus rent and a slightly longer brawl. Eight is the max per fight. Post your count in the comments. Pocket Brawlers: Idle House, currently in closed testing."
+  },
+  "instagram": {
+   "caption": "Try to count every HYPE before the K.O. Tapping a brawl stirs it up and pays out bonus rent, eight taps max per fight. Pocket Brawlers: Idle House arrives on Google Play after testing."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "none"
+ },
+ "verified": "napautus nujakkaan house.gd:1630-1637 (hype_cd, enintään 8 HYPE!-napautusta / nujakka, pop 'HYPE!'), bonusvuokra + pidempi nujakka samassa haarassa; Skater Skye roster.gd:63 erikoisliike KICKFLIP, Taxi Tony roster.gd:57. '8 TAPS. MAX HYPE.' = pelin yläraja 8. Tallenteessa 8 napautusta, Tony voitti."
+}

@@ -1,0 +1,23 @@
+{
+ "title": "What's Hiding Inside This Sand Heart?",
+ "platform_texts": {
+  "youtube": {
+   "title": "What's Hiding Inside This Sand Heart?",
+   "description": "The vacuum traces a heart, then keeps going until the whole hidden picture is out. Did you get it before the REVEALED screen? SANDROX: Sand Vacuum Puzzle is free on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  },
+  "instagram": {
+   "caption": "Heart first, picture second. Which one did you see before the sand was gone? Tell me in the comments. SANDROX: Sand Vacuum Puzzle, free on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  }
+ },
+ "hashtags": [
+  "gaming",
+  "mobilegame",
+  "indiegame",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "broad3"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_unicorn, taso 133 'UNICORN'): imuri piirtää kuvion (sydän (sisäkkäiset sydämet)) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: ROYAL-sarja (kruunusuutin, LIVE-kipinät) (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

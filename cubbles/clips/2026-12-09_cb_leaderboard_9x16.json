@@ -1,0 +1,24 @@
+{
+ "title": "World, country, friends: who is on top?",
+ "platform_texts": {
+  "youtube": {
+   "title": "World, country, friends: who is on top?",
+   "description": "The Ranks tab in Cubbles: Bubble Cube Puzzle has a player board for the world, your country and your friends, and a team board. The top three stand on a podium and your own row stays pinned at the bottom.\n\nClosed test going on, Google Play launch ahead.\n\n#leaderboard #puzzlegame #competitive #mobilegaming #brainteaser"
+  },
+  "instagram": {
+   "caption": "Podium spots are up for grabs. Players, countries, friends and whole teams all get ranked. Where do you land? Cubbles, closed test now.\n\n#leaderboard #puzzlegame #competitive #mobilegaming #brainteaser"
+  }
+ },
+ "hashtags": [
+  "#leaderboard",
+  "#puzzlegame",
+  "#competitive",
+  "#mobilegaming",
+  "#brainteaser"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "niche5"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): ranks_page.gd: Players / Teams ja World / maa / Friends, top 3 korokkeella, oma rivi alhaalla; verkossa data omalta palvelimelta. Kuvattu QA-tilassa (--qa, eristetty APPDATA, capture/menu_tour.gd): CubeNet.online() = false, joten ei verkkoa eikä kirjoituksia palvelimelle; Ranks/Team näyttävät pelin omaa esimerkkidataa (scripts/menu/demo_data.gd, keksityt nimet), pelaajan nimi testinimi Player2468. "
+}

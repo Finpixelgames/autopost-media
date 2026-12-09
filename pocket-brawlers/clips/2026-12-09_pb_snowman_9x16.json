@@ -1,0 +1,23 @@
+{
+ "title": "Try not to laugh: they threw the snowman",
+ "platform_texts": {
+  "youtube": {
+   "title": "Try not to laugh: they threw the snowman",
+   "description": "Tap the snowman and he complains that he's melting. Then a tenant picks him up and throws him. Broken things pop back after a few seconds, snowman included. Winter holiday item in Pocket Brawlers: Idle House, in testing.\n\n#wintervibes #idlegame #pixelgame #pocketbrawlers #shorts"
+  },
+  "instagram": {
+   "caption": "Keep a straight face when the snowman says \"he's melting\" and gets thrown anyway. Winter in Pocket Brawlers: Idle House, coming soon.\n\n#wintervibes #idlegame #pixelgame #pocketbrawlers"
+  }
+ },
+ "hashtags": [
+  "#wintervibes",
+  "#idlegame",
+  "#pixelgame",
+  "#pocketbrawlers"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "talvikaluste snowman roster.gd:443 (napautus: 'HE'S MELTING'), talvikausi 1.-27.12. (kuvaus päivämäärällä 2026-12-12); heitto YEET! house.gd:1573 ja osuma CRASH! :1585; heitetty kaluste on rikki 6 s ja palaa (house.gd:1582 broken = 6.0, :1517-1519). Heitto ohjattu skriptillä (sama toiminto kuin pelaajan raahausheitto), Taxi Tony roster.gd:57 heittää, Grumpy Gus :32 saa osuman."
+}

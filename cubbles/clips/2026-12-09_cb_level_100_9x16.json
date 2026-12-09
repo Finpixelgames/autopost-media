@@ -1,0 +1,23 @@
+{
+ "title": "Hard level 100, start to finish",
+ "platform_texts": {
+  "youtube": {
+   "title": "Hard level 100, start to finish",
+   "description": "Every tenth level in Cubbles: Bubble Cube Puzzle is a Hard one. Level 100 is an 8 by 8 by 8 cube with 55 ice blocks, two keys and seven locks. The middle is sped up, the ending plays in real time down to the last block.\n\nClosed test now, Google Play launch coming.\n\n#gaming #mobilegame #indiegame #cubbles"
+  },
+  "instagram": {
+   "caption": "Hard 100 from the first bubble to Hard level cleared. Ice, locks, 512 blocks. Would you clear it first try? Cubbles is in closed testing before launch.\n\n#gaming #mobilegame #indiegame #cubbles"
+  }
+ },
+ "hashtags": [
+  "#gaming",
+  "#mobilegame",
+  "#indiegame",
+  "#cubbles"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "broad3"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): levels.json taso 100: hard (joka 10. taso), n=8 -> 512 kuutiota; HUD 'HARD 100'. Loki l100: alussa jäljellä 512, jää 55, lukot 7 (levels.json mods: A x5 + B x2 lukkoa, avaimet a + b); unlock 17.63; voitto 126.63, voittoikkuna 'Hard level cleared!' +20 kolikkoa + apuväline. 13.0-93.3 s kuvattu aikavauhdilla 4x."
+}

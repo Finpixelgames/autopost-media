@@ -1,0 +1,25 @@
+{
+ "title": "Which Paint Job Wins? | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Which Paint Job Wins? | Beyond Orbit",
+   "description": "The customize screen splits every ship into hull, accent, detail and engine zones, each with its own colour. Ten combinations on one Sentinel: which one would you keep?\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#spaceship #shipdesign #scifi #spaceshooter #customization #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Strong opinion: a gold hull is too much and black accents fix almost anything. Your combo?\n\n#spaceship #shipdesign #scifi #spaceshooter #customization #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "spaceship",
+  "shipdesign",
+  "scifi",
+  "spaceshooter",
+  "customization",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "niche5"
+ },
+ "verified": "customize_screen.gd zones hull/accent/detail/engine (_on_zone_selected, _on_color_selected), ItemDatabase.color_palette (4 basic + 16 Full Version colours; not claimed which are basic). Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_customize.mp4 (CustomizeScreen.tscn, Sentinel)."
+}

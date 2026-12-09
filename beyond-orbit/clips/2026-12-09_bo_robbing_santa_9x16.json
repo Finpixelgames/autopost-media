@@ -1,0 +1,24 @@
+{
+ "title": "Pirates Tried To Rob Santa | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Pirates Tried To Rob Santa | Beyond Orbit",
+   "description": "Pirate ambushes in Beyond Orbit ring your ship and demand a cut of your credits: pay the toll or fight. On the Christmas Sleigh the answer was easy. Claim the sleigh before December 31 and it stays yours.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#christmas #christmasgaming #spaceshooter #mobilegame #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Merry Christmas from the sleigh. The pirates asked for a toll and got baubles instead.\n\n#christmas #christmasgaming #spaceshooter #mobilegame #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "christmas",
+  "christmasgaming",
+  "spaceshooter",
+  "mobilegame",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "ItemDatabase.gd id 11 'Christmas Sleigh' (event christmas_2026); event_ships.gd SHIPS[11] skin 'sleigh', claim_until 2026-12-31T23:59:59 (claimed ship stays: csv SLEIGH_CLAIM_BODY 'it stays yours forever'); mg_bullet_batch.gd skin sleigh = baubles; pirate_ambush.gd (pay toll or fight), csv AMBUSH_TITLE 'Pirate Ambush', AMBUSH_DEMAND 'They demand {pct}% of your credits', AMBUSH_FIGHT 'Fight', AMBUSH_FIGHT_ON 'No deal! Weapons hot.' Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_ambush.mp4 (ambush raised by main._update_ambush_spawn)."
+}

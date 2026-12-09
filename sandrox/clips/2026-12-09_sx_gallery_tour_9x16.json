@@ -1,0 +1,18 @@
+{
+ "title": "All 17 Gallery Rooms In One Swipe Run",
+ "platform_texts": {
+  "youtube": {
+   "title": "All 17 Gallery Rooms In One Swipe Run",
+   "description": "Every room in the SANDROX gallery is built with coins from the levels, and the framed pictures are the ones you revealed. Swipe sideways to switch rooms. Free on Google Play."
+  },
+  "instagram": {
+   "caption": "17 rooms, 3 favourites: 1. the candy shop 2. the snow lodge 3. the space cabin. Which one would you build first? SANDROX on Google Play."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "none"
+ },
+ "verified": "SANDROX 1.6.4 (36) otto gal_tour 2026-12-09: galleria (gallery_panel.gd) 17 huonetta (assets/gallery/rooms.json), kaikki valmiina; huoneen vaihto pyyhkäisemällä sivulle mistä tahansa paneelia (_input, 1.6.3, omistaja 4.12.), sama kosketuspolku kuin sormella. Tauluissa saman luvun paljastetut kuvat (GalleryRooms.picture_for). Valmiit sarjat tuovat pehmolelut lattialle. Kuvauksessa kaikki huoneet valmiiksi (tallennustila asetettu), klippi nopeutettu."
+}

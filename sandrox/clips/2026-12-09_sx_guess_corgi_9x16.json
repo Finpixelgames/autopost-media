@@ -1,0 +1,33 @@
+{
+ "title": "Ring After Ring, The Picture Closes In",
+ "platform_texts": {
+  "youtube": {
+   "title": "Ring After Ring, The Picture Closes In",
+   "description": "Outer ring first, center last. The best part of the picture is saved for the end. SANDROX: Sand Vacuum Puzzle on Google Play.\n\n#guessthepicture #satisfying #dogsoftiktok #oddlysatisfying #asmr #sandasmr #mobilegame #puzzlegame #relaxinggames #cozygames #indiegame #gaming #sandrox"
+  },
+  "instagram": {
+   "caption": "Edges first. Center last. Worth the wait.\n\n#guessthepicture #satisfying #dogsoftiktok #oddlysatisfying #asmr #sandasmr #mobilegame #puzzlegame #relaxinggames #cozygames #indiegame #gaming #androidgames #gamedev"
+  }
+ },
+ "hashtags": [
+  "guessthepicture",
+  "satisfying",
+  "dogsoftiktok",
+  "oddlysatisfying",
+  "asmr",
+  "sandasmr",
+  "mobilegame",
+  "puzzlegame",
+  "relaxinggames",
+  "cozygames",
+  "indiegame",
+  "gaming",
+  "androidgames",
+  "gamedev"
+ ],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "mega"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_corgi, taso 163 'CORGI'): imuri piirtää kuvion (renkaat reunoilta keskelle) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: PANDA-sarja (LIVE-lehdet) (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

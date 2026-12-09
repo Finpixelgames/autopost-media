@@ -1,0 +1,23 @@
+{
+ "title": "POV: you saved the Color blast for this",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: you saved the Color blast for this",
+   "description": "Color blast in Cubbles: Bubble Cube Puzzle. Select it, tap any block on the front layer and every block of that color on the layer is gone, ice and locks included. It unlocks at level 35.\n\nClosed test running now, Google Play launch is next.\n\n#gaming #mobilegame #indiegame #cubbles"
+  },
+  "instagram": {
+   "caption": "POV: the front layer is mostly one color and the Color blast is ready. One tap and the whole color pops. Cubbles is not out yet, it is in closed testing before the Google Play launch.\n\n#gaming #mobilegame #indiegame #cubbles"
+  }
+ },
+ "hashtags": [
+  "#gaming",
+  "#mobilegame",
+  "#indiegame",
+  "#cubbles"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "broad3"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): main.gd _pick_at: blast poksauttaa etukerroksen (front_cells) kaikki napautetun värin kuutiot (myös jää/lukko); economy.json booster_unlock blast 35; hud pommi-ikoni. Loki l36b: 263 -> 249 (14 kuutiota) 28.83 s, kuvausskripti valitsi värin, jota etukerroksessa eniten (14)."
+}

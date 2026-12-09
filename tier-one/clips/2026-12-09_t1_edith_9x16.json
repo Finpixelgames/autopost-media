@@ -1,0 +1,24 @@
+{
+ "title": "POV: the neighbor brought her umbrella",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: the neighbor brought her umbrella",
+   "description": "Edith's windows rattle every fight night, holiday lights and all. So she marched over to deal with the troublemakers herself. Patience: +20 meter whenever she guards. Special: Clockwork Trap.\n\nTIER ONE is free on Google Play for the holidays and after.\n\n#christmaslights #holidayseason #cardbattle #fightinggame #tierone"
+  },
+  "instagram": {
+   "caption": "POV: holiday lights up, windows shaking, and the grumpiest neighbor in town is on her way over. Edith guards, builds meter, and springs the Clockwork Trap.\n\nHoliday break plans: TIER ONE, free on Google Play.\n\n#christmaslights #holidayseason #cardbattle #fightinggame #tierone"
+  }
+ },
+ "hashtags": [
+  "christmaslights",
+  "holidayseason",
+  "cardbattle",
+  "fightinggame",
+  "tierone"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "characters.bio Edith (id 76): lives close enough to the arena that every fight night shakes her windows, grumpy old woman, had enough, grabs umbrella and marches over, loudest fighters learned not to test her patience twice; technique; passive Patience 'Gains 20 meter whenever it guards.'; special Clockwork Trap. Christmas lights and snow are illustration only (ComfyUI with characters_fullbody/edith.webp), no claim of in-game Christmas content."
+}

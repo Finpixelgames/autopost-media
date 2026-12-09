@@ -1,0 +1,34 @@
+{
+ "title": "The Missiles Are Presents | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "The Missiles Are Presents | Beyond Orbit",
+   "description": "The Christmas Sleigh swaps the missile launcher for gift wrapped missiles, and Missile Rack adds one more per salvo with every stack. Unwrap them on pirates until December 31.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#christmas #christmasgaming #spaceshooter #mobilegame #gaming #indiegame #santa #xmas #androidgames #christmaspresents #scifi #gamedev #mobilegaming #holidaygaming #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Opinion: presents should arrive at high speed. Christmas Sleigh, missiles out.\n\n#christmas #christmasgaming #spaceshooter #mobilegame #gaming #indiegame #santa #xmas #androidgames #christmaspresents #scifi #gamedev #mobilegaming #holidaygaming #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "christmas",
+  "christmasgaming",
+  "spaceshooter",
+  "mobilegame",
+  "gaming",
+  "indiegame",
+  "santa",
+  "xmas",
+  "androidgames",
+  "christmaspresents",
+  "scifi",
+  "gamedev",
+  "mobilegaming",
+  "holidaygaming",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "mega"
+ },
+ "verified": "ItemDatabase.gd id 11 'Christmas Sleigh' (event christmas_2026); event_ships.gd SHIPS[11] skin 'sleigh', claim_until 2026-12-31T23:59:59 (claimed ship stays: csv SLEIGH_CLAIM_BODY 'it stays yours forever'); mg_bullet_batch.gd skin sleigh = baubles; missile.gd _gift = skin 'sleigh' (spinning gift package with sparkle trail), _acquire_target (homing); run_cards 'missile' Missile Rack +1 missile per salvo (csv RUNCARD_MISSILE_DESC). Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_giftmissiles.mp4 (Missile Rack 2/2)."
+}

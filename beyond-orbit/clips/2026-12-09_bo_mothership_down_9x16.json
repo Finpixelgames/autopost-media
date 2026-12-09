@@ -1,0 +1,18 @@
+{
+ "title": "Take Out The Mothership | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Take Out The Mothership | Beyond Orbit",
+   "description": "Larger pirate squads in Beyond Orbit gather around a mothership. It is bigger, tougher and keeps its fighters close, so breaking it is the turning point of the fight.\n\nBeyond Orbit is on Google Play: search Beyond Orbit."
+  },
+  "instagram": {
+   "caption": "Ignored the fighters, focused the mothership, watched it burn."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "none"
+ },
+ "verified": "enemy.gd is_mothership (anchors the squad: 'motherships anchor squads rather than roam off alone', larger sprite, hit_radius 90); csv ACH_MOTHERSHIPS_KILLED_NAME 'Mothership Hunter'. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_waves.mp4."
+}

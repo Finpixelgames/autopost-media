@@ -1,0 +1,18 @@
+{
+ "title": "Which Boss Is The Worst? | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Which Boss Is The Worst? | Beyond Orbit",
+   "description": "Beyond Orbit has five boss types and each one fights differently. Four of them are in this clip: bullet bursts, gem wings, a wheel that shoots arrows in six directions and three orbs that charge. Vote for the worst one in the comments.\n\nBeyond Orbit is on Google Play: search Beyond Orbit."
+  },
+  "instagram": {
+   "caption": "Rank them from easiest to hardest. Gunship, gem wings, arrow wheel, Triad."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "none"
+ },
+ "verified": "boss.gd boss_type 1-5: 1 gunship (guns + engines, bursts), 2 wings/fins/gems, 3 'Flamethrower' (claws, jaws, crystal), 4 'Hexspine' (spins like a wheel, fires 6 arrows at once), 5 Triangle Lights (Triad). Clip shows types 1, 2, 4 and 5 (type 3 left the capture off screen). All spawned with main._make_boss_spawner. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_bosses.mp4."
+}

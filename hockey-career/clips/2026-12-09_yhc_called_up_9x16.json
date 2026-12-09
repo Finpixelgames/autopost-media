@@ -1,0 +1,18 @@
+{
+ "title": "Sent Down, Called Up | Your Hockey Career",
+ "platform_texts": {
+  "youtube": {
+   "title": "Sent Down, Called Up | Your Hockey Career",
+   "description": "Young players can start in the Development League farm team after training camp. Play well, fill the call up meter and the Elite club calls you up to the first line."
+  },
+  "instagram": {
+   "caption": "POV: you started in the farm and earned the call. Development League first, Elite League next."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "none"
+ },
+ "verified": "1.0.42 farm: FARM_NAME 'Development League', training camp (CAMP_OVR 72, CAMP_TRUST 30), notice 'STARTING IN THE FARM' + LET'S WORK, Home CALL-UP meter, CALLED UP! screen (1st Line · Elite League, pay x3) + LET'S GO. Footage h_farm (Brandon Frost -> Winnipeg Moose)."
+}

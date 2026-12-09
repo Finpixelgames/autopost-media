@@ -1,0 +1,33 @@
+{
+ "title": "Which side should it face?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Which side should it face?",
+   "description": "#puzzlegame #brainteaser #cubbles\nIn Cubbles: Bubble Cube Puzzle every bubble circles the cube once and checks the first block of each row on the front layer. If none of them is its color, it comes back with its number untouched and takes one of the five waiting slots.\n\nIn closed testing now, launching on Google Play.\n\n#mobilegame #gamingfails #3dpuzzle #indiegame #logicpuzzle #strategygame"
+  },
+  "instagram": {
+   "caption": "Full lap, zero pops. When the cube faces the wrong way the bubble just parks in a slot. Would you have turned it? Cubbles, closed test now, Google Play next.\n\n#puzzlegame #brainteaser #mobilegame #cubbles #gamingfails #3dpuzzle #indiegame #puzzle #logicpuzzle #androidgames #gamedev #strategygame #satisfying #cozygames"
+  }
+ },
+ "hashtags": [
+  "#puzzlegame",
+  "#brainteaser",
+  "#mobilegame",
+  "#cubbles",
+  "#gamingfails",
+  "#3dpuzzle",
+  "#indiegame",
+  "#puzzle",
+  "#logicpuzzle",
+  "#androidgames",
+  "#gamedev",
+  "#strategygame",
+  "#satisfying",
+  "#cozygames"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "mega"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): cube_board.shoot/target: kupla osuu vain kunkin rivin ensimmäiseen elävään etukerroksen kuutioon ja poksauttaa sen vain jos väri täsmää; main._finish_lap: kierroksen jälkeen kupla odotuspaikalle, täysi (SLOTS 5) = OUT OF SPACE (tappio, +1 slot / retry). Loki l77f: odotuspaikat 1 -> 5 kohdissa 54.73-61.07, tila fail 62.6, 186 jäljellä. Kuvattu aikavauhdilla 4x."
+}

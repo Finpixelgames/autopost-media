@@ -1,0 +1,23 @@
+{
+ "title": "15 Bottles For A Snowman Nozzle",
+ "platform_texts": {
+  "youtube": {
+   "title": "15 Bottles For A Snowman Nozzle",
+   "description": "Snow Trail runs until January 6. Every finished level fills five bottles, and bottle 15 unlocks the snowman nozzle. SANDROX: Sand Vacuum Puzzle, free on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  },
+  "instagram": {
+   "caption": "Challenge for this week: reach 15 bottles on the Snow Trail and vacuum with a snowman. Event ends January 6. SANDROX on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  }
+ },
+ "hashtags": [
+  "gaming",
+  "mobilegame",
+  "indiegame",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "broad3"
+ },
+ "verified": "SANDROX 1.6.4 (36) otto snow_unlock 2026-12-09: Snow Trail käynnissä (snow_trail.gd START 5.12.2026, END 6.1.2027 23:59 UTC, kuvauspäivä 9.12. = oikea kello, ei aikahuijausta). Polulla 14 pulloa, tason ensimmäinen pullo = 15 -> SnowRewardPopup '15 BOTTLES!' + SNOWMAN NOZZLE (STOPS[0]), EQUIP (SnowTrail.equip), jatko lumiukkosuuttimella. Taso = 5 pulloa (Game.REVEAL_BOTTLES)."
+}

@@ -1,0 +1,22 @@
+{
+ "title": "Play, Watch Or Sim | Your Hockey Career",
+ "platform_texts": {
+  "youtube": {
+   "title": "Play, Watch Or Sim | Your Hockey Career",
+   "description": "Every career game has three buttons: PLAY, WATCH and SIM. In watch mode your player skates on his own line and you can press TAKE CONTROL to jump onto the ice whenever you want. Free to download on Google Play.\n\n#hockey #mobilegame #yourhockeycareer"
+  },
+  "instagram": {
+   "caption": "Short on time? Three options every game day:\n1. Play the full game\n2. Watch your skater from the bench\n3. Sim it\nTake control whenever the moment looks right.\n\n#hockey #mobilegame #yourhockeycareer"
+  }
+ },
+ "hashtags": [
+  "hockey",
+  "mobilegame",
+  "yourhockeycareer"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "broad3"
+ },
+ "verified": "1.0.40 WATCH MATCH (project_yhc_watch_match_2026-12-06): Home PLAY MATCH + WATCH + SIM; HUD yellow 'WATCH MODE' pill, 'ON THE BENCH', red TAKE CONTROL button (game.take_control). Footage m2_watch + h_elite Home."
+}

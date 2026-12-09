@@ -1,0 +1,24 @@
+{
+ "title": "Coach Wants You On Defense | Your Hockey Career",
+ "platform_texts": {
+  "youtube": {
+   "title": "Coach Wants You On Defense | Your Hockey Career",
+   "description": "The coach's office opens between games. Switch position for a night, shut down the other team's top line, or stay after practice on your weakest skill. Your answers change your trust with the coach.\n\n#hockeygame #hockeylife #yourhockeycareer #hockeyplayer #sportsgame"
+  },
+  "instagram": {
+   "caption": "Would you move to defense for one game if the coach asked? Or take a shutdown role on the fourth line?\n\n#hockeylife #hockeygame #hockeyplayer #sportsgame #yourhockeycareer"
+  }
+ },
+ "hashtags": [
+  "hockeylife",
+  "hockeygame",
+  "hockeyplayer",
+  "sportsgame",
+  "yourhockeycareer"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "niche5"
+ },
+ "verified": "invites.gd COACH'S OFFICE: coach_pos D 'Two of our defensemen are hurt. Can you play defense tonight?' (C > D NEXT GAME), coach_check 'I need you to shut down their top line tonight. 4th line and penalty kill.', coach_practice 'Stay after practice today. Let's work on your weakest skill.' Footage h_invites."
+}

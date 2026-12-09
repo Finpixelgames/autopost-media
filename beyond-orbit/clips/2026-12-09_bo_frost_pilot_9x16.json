@@ -1,0 +1,24 @@
+{
+ "title": "60 Gifts, Gold Frame | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "60 Gifts, Gold Frame | Beyond Orbit",
+   "description": "The Winter Trail bar on the main menu tracks every gift. At 60 the second reward opens: the Frost Pilot title and a gold frame for your Squadrons card. The Frost Fighter waits at 120, until December 31.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#christmasgaming #winterevent #spaceshooter #mobilegame #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Frost Pilot claimed. Gold frame on. Next stop, the Frost Fighter at 120 gifts.\n\n#christmasgaming #winterevent #spaceshooter #mobilegame #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "christmasgaming",
+  "winterevent",
+  "spaceshooter",
+  "mobilegame",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "winter_trail_bar.gd (main menu, 1.1.23) + winter_trail_panel.gd; winter_event.gd THRESHOLDS [20, 60, 120]; csv WTRAIL_REWARD_TITLE 'FROST PILOT + GOLD FRAME', _DESC 'Pilot title and a gold frame for your Squadrons card', WTRAIL_CLAIM 'CLAIM'. Capture state 63 gifts, reward 1 claimed in the panel. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_menu.mp4 (MainMenu.tscn, no sleigh claim popup)."
+}

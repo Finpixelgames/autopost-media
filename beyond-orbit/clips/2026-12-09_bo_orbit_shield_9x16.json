@@ -1,0 +1,23 @@
+{
+ "title": "Orbs That Block Bullets | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Orbs That Block Bullets | Beyond Orbit",
+   "description": "Orbit Shield puts glowing orbs around the ship. They cancel incoming pirate fire and damage whatever touches them: two orbs at the first stack, four at the third. Which card would you take on your next level up?\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#gaming #mobilegame #indiegame #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Shield or more firepower? Orbit Shield sends orbs spinning around your ship that soak up a boss's bullet bursts and hit back on contact. Comment your pick.\n\n#gaming #mobilegame #indiegame #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "gaming",
+  "mobilegame",
+  "indiegame",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "broad3"
+ },
+ "verified": "run_cards.gd 'orbit' rare max 3, orbit_orbs 2/3/4; card_companions.gd ORBIT_R 70, enemy_bullets.cancel_in_radius (blocks shots) + take_damage on touch (ORB_DMG_MULT 1.5); csv RUNCARD_ORBIT_DESC 'Orbs circle your ship, block enemy shots and hurt what they touch.' Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_orbit.mp4 (Vanguard, 3/3 = 4 orbs, boss type 1 bursts)."
+}

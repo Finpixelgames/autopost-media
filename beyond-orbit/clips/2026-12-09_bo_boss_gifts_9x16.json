@@ -1,0 +1,23 @@
+{
+ "title": "Bosses Drop 5 Gifts | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Bosses Drop 5 Gifts | Beyond Orbit",
+   "description": "Three ways to fill the Winter Trail: pick up gifts floating in space, fly the Aurora Expanse where three times as many gifts spawn, and take down bosses for 5 gifts each. Rewards wait at 20, 60 and 120 gifts.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#gaming #androidgame #indiegames #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Fastest gifts on the Winter Trail? Bosses. Five each, straight onto the counter.\n\n#gaming #androidgame #indiegames #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "gaming",
+  "androidgame",
+  "indiegames",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "broad3"
+ },
+ "verified": "winter_event.gd BOSS_GIFTS 5, THRESHOLDS [20, 60, 120], UNTIL_UTC 2026-12-31; boss.gd:952 drop_boss_gifts when killed by player; main.gd on_gift_collected toast '+N  n / 120'; csv WTRAIL_HOW_FLOAT 'Gifts float in space', WTRAIL_HOW_AURORA '3x in Aurora Expanse' (3x spawn chance, main.gd:1538), WTRAIL_HOW_BOSS 'Bosses drop 5', WTRAIL_REWARD_SHIP 'FROST FIGHTER'. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_bossgifts.mp4."
+}

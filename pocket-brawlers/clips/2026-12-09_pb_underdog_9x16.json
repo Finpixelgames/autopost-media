@@ -1,0 +1,32 @@
+{
+ "title": "Common intern vs legendary knight",
+ "platform_texts": {
+  "youtube": {
+   "title": "Common intern vs legendary knight",
+   "description": "#pocketbrawlers #idlegame #pixelart\n\nThe Intern is a common tenant. Sir Reginald is legendary. Rarity only sets the starting skill levels, so Toughness upgrades on the intern change the odds. Pocket Brawlers: Idle House, five skills per tenant, Google Play after closed testing.\n\n#mobilegame #underdog #indiegame #gaming #pixelgame #idlegames #indiedev #shorts"
+  },
+  "instagram": {
+   "caption": "Rarity is overrated, training isn't. The common intern levels Toughness, the legendary knight throws a Royal Decree, and the intern still says NEXT! Pocket Brawlers: Idle House is getting ready for Google Play.\n\n#pocketbrawlers #idlegame #pixelart #mobilegame #underdog #indiegame #gaming #pixelgame #idlegames #indiedev #gamedev #8bitart #androidgames"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#idlegame",
+  "#pixelart",
+  "#mobilegame",
+  "#underdog",
+  "#indiegame",
+  "#gaming",
+  "#pixelgame",
+  "#idlegames",
+  "#indiedev",
+  "#gamedev",
+  "#8bitart",
+  "#androidgames"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "mega"
+ },
+ "verified": "The Intern roster.gd:14 (common, COFFEE SPILL), Sir Reginald roster.gd:30 (legend, ROYAL DECREE); riita house.gd:36 GRIPES ['YOU'RE ON MY FOOT', 'I LIKE THE VIEW']; voittorivi 'NEXT!' house.gd:47 WIN_LINES (valittu kuvauksessa); Toughness = 'WINS MORE' hahmokortissa, voittaja arvotaan painotettuna taidolla (house.gd end_fight). Kuvauksessa harjoittelijan Toughness asetettu tasolle 38 ja nostettu napautuksella 39:ään; 2. otto (1. otossa Reginald voitti, ei käytetty). Harvinaisuus = aloitustasot."
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Bet you can't out-open Nika",
+ "platform_texts": {
+  "youtube": {
+   "title": "Bet you can't out-open Nika",
+   "description": "Nika ruled the underground street fights, but that kind of reputation is gone by morning. So she moved somewhere the spotlight stays on. First hit of the match gives her +30 extra meter. Special: Thousand Fists.\n\nGet TIER ONE free from Google Play.\n\n#streetfighter #cardbattler #neonaesthetic #martialarts #fightergame #tierone"
+  },
+  "instagram": {
+   "caption": "Try to beat her to the first hit. Nika's Combo Starter banks +30 meter the moment she lands one, and Thousand Fists is waiting right behind it.\n\nTIER ONE is free on Google Play.\n\n#streetfighter #cardbattler #neonaesthetic #martialarts #fightergame #tierone"
+  }
+ },
+ "hashtags": [
+  "streetfighter",
+  "cardbattler",
+  "neonaesthetic",
+  "martialarts",
+  "fightergame",
+  "tierone"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "niche5"
+ },
+ "verified": "characters.bio Nika (id 62): name in underground street fights under neon signs nobody shut down, reputation disappears when you leave the block, fades by morning, now fights where the spotlight stays; speed; passive Combo Starter 'First hit of the match grants +30 extra meter.'; special Thousand Fists. Art: ComfyUI with characters_fullbody/nika.webp."
+}

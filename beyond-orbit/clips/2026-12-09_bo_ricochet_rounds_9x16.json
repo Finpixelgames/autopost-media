@@ -1,0 +1,25 @@
+{
+ "title": "Bullets That Bounce To The Next Pirate | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Bullets That Bounce To The Next Pirate | Beyond Orbit",
+   "description": "Ricochet Rounds, one of the rare cards added in the Beyond Orbit winter update. After a hit, machine gun bullets turn toward the closest other enemy in range. Stack it three times for three bounces per bullet.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#spaceshooter #roguelite #shmup #scifigame #arcadegame #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Take Ricochet Rounds on a level up and the machine gun stops wasting shots. A bullet that hits goes looking for another target. Three stacks, three bounces.\n\n#spaceshooter #roguelite #shmup #scifigame #arcadegame #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "spaceshooter",
+  "roguelite",
+  "shmup",
+  "scifigame",
+  "arcadegame",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "niche5"
+ },
+ "verified": "run_cards.gd 'ricochet' rare, max 3, ricochet_bounces = stacks (1/2/3, dmg x0.7 per bounce); mg_bullet_batch.gd _try_ricochet: after a hit the bullet turns to the nearest other enemy within 300 px; csv RUNCARD_RICOCHET_NAME 'Ricochet Rounds', _DESC 'MG bullets bounce to the next enemy after a hit.'; RARE_MIN_LEVEL 3. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_ricochet.mp4 (Viper, card 3/3)."
+}

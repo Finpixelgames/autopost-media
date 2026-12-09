@@ -1,0 +1,23 @@
+{
+ "title": "POV: The gym guy picked a fight with the librarian",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: The gym guy picked a fight with the librarian",
+   "description": "Brodie's application literally says \"I lift.\" Librarian Linda asked nicely, then used SHHH!. Brodie hit the wall and blamed the floor. Pocket Brawlers: Idle House, Google Play launch to follow.\n\n#pocketbrawlers #videogames #mobilegame #indiegames #shorts"
+  },
+  "instagram": {
+   "caption": "POV: you lift, you tell her she's asking for it, and the librarian says she asked nicely. Then SHHH! Then the wall. \"I slipped.\" Pocket Brawlers: Idle House, in testing on Android.\n\n#pocketbrawlers #videogames #mobilegame #indiegames"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#videogames",
+  "#mobilegame",
+  "#indiegames"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "broad3"
+ },
+ "verified": "Brodie roster.gd:10 (kuntosalikaveri, erikoisliike PROTEIN SPLASH), Librarian Linda roster.gd:46 (erikoisliike SHHH!); riita house.gd:42 GRIPES ['YOU'RE ASKING FOR IT', 'I ASKED NICELY']; häviäjän rivi 'I SLIPPED' house.gd:48 LOSE_LINES (valittu kuvauksessa). Nujakka 4F GYMissä, Linda voitti, Brodie lensi vasempaan seinään (SPLAT)."
+}

@@ -1,0 +1,24 @@
+{
+ "title": "32 Clubs, One Cup | Your Hockey Career",
+ "platform_texts": {
+  "youtube": {
+   "title": "32 Clubs, One Cup | Your Hockey Career",
+   "description": "The Elite League now has 32 clubs in an Eastern and a Western conference with four divisions: Atlantic, Great Lakes, Prairie and Pacific. Sixteen teams reach the playoffs. Get Your Hockey Career free on Google Play.\n\n#hockeygame #hockeylife #yourhockeycareer #hockeyplayer #sportsgame"
+  },
+  "instagram": {
+   "caption": "Challenge: finish top three in your division. 32 clubs, 30 games, 16 playoff spots, one Elite Cup.\n\n#hockeylife #hockeygame #hockeyplayer #sportsgame #yourhockeycareer"
+  }
+ },
+ "hashtags": [
+  "hockeylife",
+  "hockeygame",
+  "hockeyplayer",
+  "sportsgame",
+  "yourhockeycareer"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "niche5"
+ },
+ "verified": "world.gd ELITE_TEAMS = 32; season.gd conferences Eastern/Western, divisions Atlantic, Great Lakes, Prairie, Pacific; 30-game season; 16-team playoffs (3 per division + 2 wild cards per conference). Footage h_elite: DIVISION, CONFERENCE, LEAGUE tables, '16 teams make the playoffs'."
+}

@@ -1,0 +1,24 @@
+{
+ "title": "A Christmas Tree Vacuumed Into Snowy Sand",
+ "platform_texts": {
+  "youtube": {
+   "title": "A Christmas Tree Vacuumed Into Snowy Sand",
+   "description": "White surface, a zigzag tree in the green layer below, a trunk, and a star dug twice so it turns yellow. Sandbox mode in SANDROX: Sand Vacuum Puzzle on Google Play.\n\n#christmas #winter #sandart #satisfying #sandrox"
+  },
+  "instagram": {
+   "caption": "It began as plain white sand. One zigzag later there was a tree, and the star needed a second pass. Happy holidays from SANDROX.\n\n#christmas #winter #sandart #satisfying #sandrox"
+  }
+ },
+ "hashtags": [
+  "christmas",
+  "winter",
+  "sandart",
+  "satisfying",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (otto s_tree): hiekkalaatikkotila (main._enter_sandbox), joulukuusi siksakina lumivalkoiseen pintaan, runko, tähti kahdesti. Imuri liikkuu oikeilla osoitinkutsuilla; värilukko imee aloituskohdan värin, saman viivan uusi veto kaivaa kerroksen syvemmälle (vacuum.gd lock_color). Pinnan väri REPAINTilla (pelin oma työkalu, hiekkalaatikossa ilmainen); kuusessa kerrosvärit vihreä + keltainen asetettu ennen kuvaa (sim.recolor_layer, sama kuin REPAINT), suutin + letku = Snow Trailin palkinnot."
+}

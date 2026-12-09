@@ -1,0 +1,32 @@
+{
+ "title": "Rate these tenant applications: who gets the room?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Rate these tenant applications: who gets the room?",
+   "description": "#pocketbrawlers #idlegame #pixelart\n\nEvery tenant in Pocket Brawlers: Idle House applies with a letter. Business Bob wants a corner office, Zombie Zed wants a south facing window, Rocker Ray rehearses at 6 AM, Opera Olga breaks glass. Which one gets the room? You always see who you are getting, no random packs. Google Play release follows closed testing.\n\n#mobilegame #indiegame #cozygame #funnygames #tycoon #pixelgame #simulationgame #shorts"
+  },
+  "instagram": {
+   "caption": "Landlord duty: one room, six applications. The intern offers to pay in exposure. Sumo Sato is fine with small rooms, less fine with small doors. Who are you accepting?\n\nPocket Brawlers: Idle House, launching on Google Play after testing.\n\n#pocketbrawlers #idlegame #pixelart #mobilegame #indiegame #cozygame #funnygames #tycoon #pixelgame #simulationgame #8bit #retrogaming #androidgame"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#idlegame",
+  "#pixelart",
+  "#mobilegame",
+  "#indiegame",
+  "#cozygame",
+  "#funnygames",
+  "#tycoon",
+  "#pixelgame",
+  "#simulationgame",
+  "#8bit",
+  "#retrogaming",
+  "#androidgame"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "mega"
+ },
+ "verified": "hakemustaulu ui.gd _draw_apply ('TENANT APPLICATIONS', 2 hakijaa kerrallaan, harvinaisuus, kirje, ACCEPT-hinta); kirjeet roster.gd 'letter': Business Bob ('Per my last email: I would like a corner office.'), Zombie Zed ('Braaains. Also a south facing window.'), Rocker Ray ('Band practice is at 6 AM. Every day. Deal with it.'), Opera Olga ('My voice can break glass. And noses.'), Sumo Sato ('Small rooms are fine. Small doors are a problem.'), The Intern ('Can pay rent in exposure. Also coffee.'). Caveman Grog roster.gd:113 UNGA BUNGA; riita house.gd:37 ['NICE FACE', 'THANKS, IT'S NEW']. Hakijat asetettu kuvaukseen skriptillä (pelissä taulu arpoo 2 hakijaa kerrallaan)."
+}

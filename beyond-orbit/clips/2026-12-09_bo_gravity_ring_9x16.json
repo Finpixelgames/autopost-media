@@ -1,0 +1,25 @@
+{
+ "title": "When The Ring Turns Red, Pull Away | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "When The Ring Turns Red, Pull Away | Beyond Orbit",
+   "description": "Planets, moons and suns got a warning ring in the winter update. The outer ring appears when you head toward one, and the inner edge turns red with a beep once a crash is less than 1.2 seconds away.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#spaceshooter #spacegame #scifigame #arcadegame #spaceexploration #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Dare: get close enough to see red, then pull out. That ring is the only warning you get.\n\n#spaceshooter #spacegame #scifigame #arcadegame #spaceexploration #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "spaceshooter",
+  "spacegame",
+  "scifigame",
+  "arcadegame",
+  "spaceexploration",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "niche5"
+ },
+ "verified": "gravity_warning.gd (winter update A1): cyan dashed ring at WARN_RADIUS_MULT 1.8 x radius when closing in on a planet, moon or sun; collision edge turns red when time to impact < RED_TTI 1.2 s, plays 'dash_warning' beep once. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_gravity.mp4 (Corsair)."
+}

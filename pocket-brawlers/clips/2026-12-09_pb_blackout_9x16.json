@@ -1,0 +1,32 @@
+{
+ "title": "The power went out. The brawls did not.",
+ "platform_texts": {
+  "youtube": {
+   "title": "The power went out. The brawls did not.",
+   "description": "#pocketbrawlers #idlegame #pixelart\n\nRandom event in Pocket Brawlers: Idle House. The lights go out for 10 seconds, only the eyes glow, and the house earns double rent in the dark. The fights carry on regardless. Coming to Google Play after closed testing.\n\n#mobilegame #indiegame #pixelgame #gaming #indiedev #gamedev #8bit #shorts"
+  },
+  "instagram": {
+   "caption": "Power cut. Ten seconds of darkness, double rent, and nobody stops fighting. Pocket Brawlers: Idle House, launch date to be announced.\n\n#pocketbrawlers #idlegame #pixelart #mobilegame #indiegame #pixelgame #gaming #indiedev #gamedev #8bit #retrogaming #androidgames #simulationgame"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#idlegame",
+  "#pixelart",
+  "#mobilegame",
+  "#indiegame",
+  "#pixelgame",
+  "#gaming",
+  "#indiedev",
+  "#gamedev",
+  "#8bit",
+  "#retrogaming",
+  "#androidgames",
+  "#simulationgame"
+ ],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "mega"
+ },
+ "verified": "satunnaistapahtuma BLACKOUT house.gd:1302 (banneri 'BLACKOUT!') ja 1303 ('DOUBLE RENT IN THE DARK'), kesto BLACKOUT_S = 10 s, vuokra x2 pimeän aikana house.gd _process; pimeässä näkyvät vain silmät; napautus nujakkaan toimii pimeässäkin (HYPE!). Kuvauksessa tapahtuma käynnistetty skriptillä."
+}

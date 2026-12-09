@@ -1,0 +1,18 @@
+{
+ "title": "Three tough tenants visit the neighbours",
+ "platform_texts": {
+  "youtube": {
+   "title": "Three tough tenants visit the neighbours",
+   "description": "House Call: pick a crew of tenants and send them to brawl in another player's house for up to 60 seconds. It is a visit, not a raid: the host loses nothing and gets teeth for hosting. Pocket Brawlers: Idle House, in testing ahead of Google Play."
+  },
+  "instagram": {
+   "caption": "The boxer, the karate guy and the lumberjack went next door. A minute later the neighbours had stories to tell. House Call in Pocket Brawlers: Idle House, coming to Google Play."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "none"
+ },
+ "verified": "House Call -vierailu ui.gd:1888 ('VISITING <talo>'), lopetuspaneeli ui.gd:2055 'HOUSE CALL OVER' (kolikot, voitetut nujakat, hypet); vierailu kestää enintään 60 s, porukassa enintään 8, isäntä saa hampaita vieraista eikä menetä mitään (economy visit, ei ryöstöä). Porukka: Boxer Bonnie roster.gd:89, Karate Ken :87, Lumberjack Lars :93 (TIMBER!). Isäntätalo NEXT DOOR on kuvausta varten keksitty (tavalliset asukkaat, ei oikean pelaajan taloa, ei TIER ONE -vieraita)."
+}

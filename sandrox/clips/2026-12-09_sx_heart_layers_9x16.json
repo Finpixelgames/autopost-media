@@ -1,0 +1,33 @@
+{
+ "title": "Three Hearts, Three Layers Deep",
+ "platform_texts": {
+  "youtube": {
+   "title": "Three Hearts, Three Layers Deep",
+   "description": "Each heart goes one layer deeper than the one outside it, so every ring has its own color. Made in the sandbox mode of SANDROX: Sand Vacuum Puzzle on Google Play.\n\n#sandart #satisfying #oddlysatisfying #asmr #sandasmr #mobilegame #puzzlegame #relaxinggames #cozygames #indiegame #gaming #androidgames #sandrox"
+  },
+  "instagram": {
+   "caption": "Deeper means a different color.\n\n#sandart #satisfying #oddlysatisfying #asmr #sandasmr #mobilegame #puzzlegame #relaxinggames #cozygames #indiegame #gaming #androidgames #gamedev #guessthepicture"
+  }
+ },
+ "hashtags": [
+  "sandart",
+  "satisfying",
+  "oddlysatisfying",
+  "asmr",
+  "sandasmr",
+  "mobilegame",
+  "puzzlegame",
+  "relaxinggames",
+  "cozygames",
+  "indiegame",
+  "gaming",
+  "androidgames",
+  "gamedev",
+  "guessthepicture"
+ ],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "mega"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (otto s_heart): hiekkalaatikkotila (main._enter_sandbox), kolme sisäkkäistä sydäntä (ulompi 1, keskimmäinen 2, sisin 3 kerrosta syvällä). Imuri liikkuu oikeilla osoitinkutsuilla; värilukko imee aloituskohdan värin, saman viivan uusi veto kaivaa kerroksen syvemmälle (vacuum.gd lock_color). Pinnan väri REPAINTilla (pelin oma työkalu, hiekkalaatikossa ilmainen)."
+}

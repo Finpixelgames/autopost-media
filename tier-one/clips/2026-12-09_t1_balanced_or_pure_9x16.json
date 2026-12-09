@@ -1,0 +1,18 @@
+{
+ "title": "Balanced team or pure power?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Balanced team or pure power?",
+   "description": "Your TIER ONE deck is three cards. Mix Power, Technique and Speed for a Balanced Team: +20% special meter. Go all one type for Pure: +3% damage, but all three are weak to the same type. All Power loses to Speed.\n\nTIER ONE: free card fighting game on Google Play."
+  },
+  "instagram": {
+   "caption": "Which deck are you running? Balanced builds Specials faster. Pure Power hits a bit harder and fears every Speed fighter.\n\nBuild yours in TIER ONE on Google Play at zero cost."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "none"
+ },
+ "verified": "217_combat_v2.sql: three different types v_bal 1.2 (meter gain x1.2), three same v_pure 1.03 (damage); lib/screens/home/home_screen.dart texts 'BALANCED TEAM · +20% special meter' and 'PURE <TYPE> · +3% damage · weak vs <type>'. Hank power, Ryo technique, Nika speed, Skarr power, Haze power (characters snapshot). Cards: CardFrontFace (epic)."
+}

@@ -1,0 +1,24 @@
+{
+ "title": "The Best Reward Is At Bottle 100",
+ "platform_texts": {
+  "youtube": {
+   "title": "The Best Reward Is At Bottle 100",
+   "description": "The Snow Trail has five stops: snowman nozzle, coins, candy cane hose, coins and the big one at bottle 100. Event until January 6. SANDROX: Sand Vacuum Puzzle on Google Play.\n\n#christmas #winter #satisfying #cozygames #sandrox"
+  },
+  "instagram": {
+   "caption": "Bold claim: nothing beats the bottle 100 reward on the Snow Trail. Ends January 6. SANDROX on Google Play.\n\n#christmas #winter #satisfying #cozygames #sandrox"
+  }
+ },
+ "hashtags": [
+  "christmas",
+  "winter",
+  "satisfying",
+  "cozygames",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "SANDROX 1.6.4 (36) otto snow_trail 2026-12-09: päävalikko lumisateella + Snow Trail -kortti (main_menu.gd, SnowTrail.visible_in_menu), polkupaneeli (snow_trail_panel.gd), polulla 97 pulloa, taso -> 100. pullo -> SnowRewardPopup '100 BOTTLES!' SNOWY + FROSTY (STOPS[4]: av_snowy, fr_frosty, ht_snow_legend, hb_snowfall). Pysäkit 15/30/50/75/100. Tapahtuma 5.12.2026-6.1.2027."
+}

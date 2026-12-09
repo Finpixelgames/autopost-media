@@ -1,0 +1,23 @@
+{
+ "title": "POV: You asked where your gift was",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: You asked where your gift was",
+   "description": "Winter holidays in Pocket Brawlers: Idle House: \"Where is my gift?\" \"You were bad.\" One brawl later the gift stack gets delivered the fast way. Holiday decorations and gripes run Dec 1 to 27. Coming to Google Play after testing.\n\n#christmas #idlegame #pixelart #pocketbrawlers #shorts"
+  },
+  "instagram": {
+   "caption": "POV: you were bad this year and the gift stack is within throwing distance. Happy holidays from the brawl house.\n\nPocket Brawlers: Idle House, on Google Play after testing.\n\n#christmas #idlegame #pixelart #pocketbrawlers"
+  }
+ },
+ "hashtags": [
+  "#christmas",
+  "#idlegame",
+  "#pixelart",
+  "#pocketbrawlers"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "talven riita seasons.gd:24 ['WHERE IS MY GIFT?', 'YOU WERE BAD'] (talvikausi 1.-27.12., kuvaus päivämäärällä 2026-12-12); kalusteet roster.gd:442-444 (xmas_tree, gift_stack 'SOCKS AGAIN', snowman), takka; heitto house.gd YEET! 1573 + osuma CRASH! 1585 (heiteltävät tavarat). Grumpy Gus roster.gd:32, Barista Bea roster.gd:55. Heitto ohjattu skriptillä (sama toiminto kuin pelaajan raahausheitto)."
+}

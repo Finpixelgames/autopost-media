@@ -1,0 +1,23 @@
+{
+ "title": "The winter tenant who asked for no heating",
+ "platform_texts": {
+  "youtube": {
+   "title": "The winter tenant who asked for no heating",
+   "description": "Frosty Fred only shows up on the application board during the winter holidays (Dec 1 to 27). His letter: \"Please do not turn the heating on. I mean it.\" His special move: Snow Day. Pocket Brawlers: Idle House, headed to Google Play.\n\n#holidayseason #cozygame #pixelart #pocketbrawlers #shorts"
+  },
+  "instagram": {
+   "caption": "Frosty Fred's house rules:\n1. no heating\n2. the \"carols\" are him crying\n3. no fighting... he wins one anyway\nLimited winter tenant in Pocket Brawlers: Idle House.\n\n#holidayseason #cozygame #pixelart #pocketbrawlers"
+  }
+ },
+ "hashtags": [
+  "#holidayseason",
+  "#cozygame",
+  "#pixelart",
+  "#pocketbrawlers"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "Frosty Fred roster.gd:269 (season winter, rare, erikoisliike SNOW DAY, kirje 'Please do not turn the heating on. I mean it.'), hakijana vain talvikaudella seasons.gd:23 (1.-27.12., tenant frosty_fred); talven riita seasons.gd:24 ['TURN OFF THE CAROLS', 'THAT'S MY CRYING'] (Gus sanoo 1., Fred vastaa). Kuvaus päivämäärällä 2026-12-12, hakemus hyväksytty ja paneeli suljettu X:llä; Fred voitti."
+}

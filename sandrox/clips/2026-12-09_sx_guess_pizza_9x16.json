@@ -1,0 +1,18 @@
+{
+ "title": "Slicing The Sand Is The Best Way To Reveal",
+ "platform_texts": {
+  "youtube": {
+   "title": "Slicing The Sand Is The Best Way To Reveal",
+   "description": "Eight cuts from the center, then a spiral to clean up. Unpopular opinion maybe, but nothing beats it. SANDROX: Sand Vacuum Puzzle, free on Google Play."
+  },
+  "instagram": {
+   "caption": "Unpopular opinion: cut the sand into slices first. The picture comes out faster and it looks better. SANDROX on Google Play."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "none"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_pizza, taso 121 'PIZZA'): imuri piirtää kuvion (8 siivua keskeltä + spiraali) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: DONUT-sarja (LIVE-strösselit) (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

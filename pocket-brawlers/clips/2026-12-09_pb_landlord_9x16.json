@@ -1,0 +1,33 @@
+{
+ "title": "POV: You're the landlord and she says you fear her",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: You're the landlord and she says you fear her",
+   "description": "#pocketbrawlers #idlegame #pixelart\n\nPOV: you are the landlord. Officer Dave threatens to report Punk Penny, Penny says the landlord fears her, so the landlord lifts her out of the argument and drops her next to Handyman Hank. Dropping a tenant beside a neighbour starts a brawl on the spot and pays a bonus. Pocket Brawlers: Idle House is in closed testing, Google Play later.\n\n#mobilegame #indiegame #funnygames #cozygame #gaming #pixelgame #indiedev #shorts"
+  },
+  "instagram": {
+   "caption": "POV: somebody in your building claims the landlord fears them. Guess who owns the building. Pick them up, drop them beside a neighbour, collect the DROP! bonus. Pocket Brawlers: Idle House, coming soon on Android.\n\n#pocketbrawlers #idlegame #pixelart #mobilegame #indiegame #funnygames #cozygame #gaming #pixelgame #indiedev #gamedev #retrogaming #8bit #androidgames"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#idlegame",
+  "#pixelart",
+  "#mobilegame",
+  "#indiegame",
+  "#funnygames",
+  "#cozygame",
+  "#gaming",
+  "#pixelgame",
+  "#indiedev",
+  "#gamedev",
+  "#retrogaming",
+  "#8bit",
+  "#androidgames"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "mega"
+ },
+ "verified": "riita house.gd:36 GRIPES ['I'M TELLING THE LANDLORD', 'THE LANDLORD FEARS ME']; Officer Dave roster.gd:26, Punk Penny roster.gd:85 (MOSH PIT); asukkaan raahaus ja pudotus naapurin viereen aloittaa nujakan ja maksaa bonuksen: pop 'DROP! +<kolikot>' house.gd:2052 (_land, 16 px:n säde). Raahaus ohjattu skriptillä samalla kosketusreitillä kuin pelaaja (touch_down/drag/up). Penny voitti."
+}

@@ -1,0 +1,24 @@
+{
+ "title": "A Comet Made Of Snow | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "A Comet Made Of Snow | Beyond Orbit",
+   "description": "Comets in Beyond Orbit sound an alarm before they cross your path. Inside the Aurora Expanse, the winter region of the update, they come in as snow comets.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#wintervibes #snowday #spaceshooter #indiegame #beyondorbit"
+  },
+  "instagram": {
+   "caption": "POV: COMET INCOMING, and it is snowing.\n\n#wintervibes #snowday #spaceshooter #indiegame #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "wintervibes",
+  "snowday",
+  "spaceshooter",
+  "indiegame",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "main.gd:2032 comet.snow = biome_at(ship) == AURORA ('talvialue: lumikomeetta'); comet.gd SNOW_HEAD snow_comet_head.png; csv WARN_COMET 'COMET INCOMING!'. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_snowcomet.mp4."
+}

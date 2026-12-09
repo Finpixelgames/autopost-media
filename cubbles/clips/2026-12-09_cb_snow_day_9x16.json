@@ -1,0 +1,23 @@
+{
+ "title": "Snow day puzzle: one more level",
+ "platform_texts": {
+  "youtube": {
+   "title": "Snow day puzzle: one more level",
+   "description": "It is snowing on the Cubbles home screen too: the winter backdrop with snowy trees runs through early January. Then it is just you, the cube and a row of bubbles.\n\nCubbles: Bubble Cube Puzzle is in closed testing on Android, launching on Google Play soon.\n\n#winter #puzzlegame #cozygames #cubbles"
+  },
+  "instagram": {
+   "caption": "Snow outside, snow on the home screen. A quiet winter evening with a cube to pop, level by level. Cubbles, in closed testing, coming to Google Play.\n\n#winter #puzzlegame #cozygames #cubbles"
+  }
+ },
+ "hashtags": [
+  "#winter",
+  "#puzzlegame",
+  "#cozygames",
+  "#cubbles"
+ ],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): home_page.gd BACKDROPS [['winter', 12, 1, 1, 6]] = talvitausta 1.12.-6.1. ja Snowfall näkyy vain winter-taustalla (_place_backdrop); kuvaus 9.12., Home 0-7.1 s.  Loki snow: taso 26 alkaa 7.13, voitto 92.57, kortti Seahorse (Under the Sea). Keskivaihe 4x."
+}

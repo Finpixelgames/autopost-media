@@ -1,0 +1,24 @@
+{
+ "title": "Ice blocks need two hits",
+ "platform_texts": {
+  "youtube": {
+   "title": "Ice blocks need two hits",
+   "description": "Close up on the ice blocks in Cubbles: Bubble Cube Puzzle. A bubble of the right color cracks the shell on the first pass and pops the block on the next one, so every ice block costs two from the bubble's number.\n\nCubbles is in closed testing on Android and comes to Google Play soon.\n\n#puzzlegame #brainteaser #3dpuzzle #satisfying #cozygames"
+  },
+  "instagram": {
+   "caption": "Two hits per ice block. Crack, then pop. A small rule that changes how you count every bubble. Cubbles: Bubble Cube Puzzle is in closed testing, Google Play release coming.\n\n#puzzlegame #brainteaser #3dpuzzle #satisfying #cozygames"
+  }
+ },
+ "hashtags": [
+  "#puzzlegame",
+  "#brainteaser",
+  "#3dpuzzle",
+  "#satisfying",
+  "#cozygames"
+ ],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "niche5"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): docs/MECHANICS.md jääkuutio tasolta 41, kaksi osumaa; cube_board.gd shoot(): hp > 1 -> hp -= 1, last_hit 'crack', muuten pop(); main.gd _shoot: crack kuluttaa kuplan numeron + Sfx crack + jäänsirut (cube_view.crack_now). levels.json taso 91: n=8, 62 jääkuutiota. Loki capture/logs/l91z.jsonl: crack-tapahtumat 16.57-17.00 (5), 29.70, 30.33, 32.70-35.13, 42.73, 42.83."
+}

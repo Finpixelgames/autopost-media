@@ -1,0 +1,23 @@
+{
+ "title": "POV: last level before bed on a winter night",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: last level before bed on a winter night",
+   "description": "The finish of a level in Cubbles: Bubble Cube Puzzle: the final blocks pop, the level is complete and a new card drops into the album.\n\nClosed testing on Android now, Google Play launch soon.\n\n#christmasvibes #puzzlegame #satisfying #cubbles"
+  },
+  "instagram": {
+   "caption": "POV: cocoa is cold, the cube is gone, a new card is in. Good night. Cubbles, closed test now, coming to Google Play.\n\n#christmasvibes #puzzlegame #satisfying #cubbles"
+  }
+ },
+ "hashtags": [
+  "#christmasvibes",
+  "#puzzlegame",
+  "#satisfying",
+  "#cubbles"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): home_page.gd BACKDROPS [['winter', 12, 1, 1, 6]] = talvitausta 1.12.-6.1. ja Snowfall näkyy vain winter-taustalla (_place_backdrop); kuvaus 9.12., Home 0-7.1 s.  Loki snow: jäljellä 5 -> 0 kohdassa 88.3-92.23, voitto 92.57 + Seahorse-kortti (NEW)."
+}

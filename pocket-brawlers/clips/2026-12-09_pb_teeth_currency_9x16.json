@@ -1,0 +1,23 @@
+{
+ "title": "Unpopular opinion: teeth are the best game currency",
+ "platform_texts": {
+  "youtube": {
+   "title": "Unpopular opinion: teeth are the best game currency",
+   "description": "Coins are boring. In Pocket Brawlers: Idle House a brawl can knock a tooth loose, you tap it before it vanishes, and teeth pay for special move upgrades and the nicer furniture. Coming to Google Play once testing wraps up.\n\n#pocketbrawlers #gamer #androidgames #indiegame #shorts"
+  },
+  "instagram": {
+   "caption": "Controversial, but teeth beat gold coins as a currency. They fly out of brawls, you pick them up, you spend them on special moves. Pocket Brawlers: Idle House, not released yet.\n\n#pocketbrawlers #gamer #androidgames #indiegame"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#gamer",
+  "#androidgames",
+  "#indiegame"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "broad3"
+ },
+ "verified": "hammas irtoaa nujakasta house.gd:1106-1107 (taloudessa per_fight-todennäköisyys) ja spawn_tooth house.gd:1188; napautus poimii hampaan ja näyttää '+1' house.gd:1622, hammaslaskuri HUD:ssa 37 -> 39; hampaat ovat pelin toinen valuutta (erikoisliikkeiden tasot, kaupan kalusteet). Handyman Hank NAIL GUN roster.gd:34. Kuvauksessa hampaiden ilmestyminen varmistettu skriptillä (spawn_tooth K.O.:n kohdalla)."
+}

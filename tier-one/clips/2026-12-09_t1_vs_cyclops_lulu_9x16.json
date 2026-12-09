@@ -1,0 +1,25 @@
+{
+ "title": "Cyclops vs Lulu: who wins?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Cyclops vs Lulu: who wins?",
+   "description": "Cyclops: Power type, Earthquake Stomp sends 25% of every strike into a second enemy. Lulu: Speed type, Lucky Charm heals 25% HP after a successful parry. Speed beats Power. Pick your winner in the comments.\n\nPlay TIER ONE free on Google Play.\n\n#whowins #cardgame #versus #fightinggame #tcg #tierone"
+  },
+  "instagram": {
+   "caption": "Size or type advantage? Cyclops stomps two enemies at once. Lulu parries, heals and hits 1.2x harder thanks to Speed beating Power. Drop your pick below.\n\nTIER ONE, free card duels on Google Play.\n\n#whowins #cardgame #versus #fightinggame #tcg #tierone"
+  }
+ },
+ "hashtags": [
+  "whowins",
+  "cardgame",
+  "versus",
+  "fightinggame",
+  "tcg",
+  "tierone"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "niche5"
+ },
+ "verified": "Cyclops (id 77) power, Earthquake Stomp 'Strikes also hit another enemy for 25%.', special Titan Stomp; Lulu (id 68) speed, Lucky Charm 'A successful parry heals 25% HP.', special Dreamy Twirl; fighter_type.dart + 217 type_mult: speed beats power 1.2x, reverse 0.85x. Art: game characters_fullbody (cyclop.webp, lulu.webp)."
+}

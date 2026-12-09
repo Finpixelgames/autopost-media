@@ -1,0 +1,23 @@
+{
+ "title": "POV: One Loop Turns Into A Flower",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: One Loop Turns Into A Flower",
+   "description": "A single continuous vacuum stroke, four petals, and the center dug a little deeper for color. Sandbox mode, SANDROX: Sand Vacuum Puzzle on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  },
+  "instagram": {
+   "caption": "POV: you said one more stroke and then this happened. Sandbox mode in SANDROX, free on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  }
+ },
+ "hashtags": [
+  "gaming",
+  "mobilegame",
+  "indiegame",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "broad3"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (otto s_flower): hiekkalaatikkotila (main._enter_sandbox), nelilehtinen kukka yhdellä vedolla + keskusta kahdesti. Imuri liikkuu oikeilla osoitinkutsuilla; värilukko imee aloituskohdan värin, saman viivan uusi veto kaivaa kerroksen syvemmälle (vacuum.gd lock_color). Pinnan väri REPAINTilla (pelin oma työkalu, hiekkalaatikossa ilmainen)."
+}

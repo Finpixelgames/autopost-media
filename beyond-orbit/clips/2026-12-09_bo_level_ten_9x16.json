@@ -1,0 +1,18 @@
+{
+ "title": "Level 1 vs Level 10 | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Level 1 vs Level 10 | Beyond Orbit",
+   "description": "Every level up in Beyond Orbit offers 3 cards and the picks last for the whole flight. The same Sentinel flies twice here: level 1 with no cards, then level 10 with Spread Shot, Ricochet Rounds, Nova Kills, damage and fire rate.\n\nBeyond Orbit is on Google Play: search Beyond Orbit."
+  },
+  "instagram": {
+   "caption": "Unpopular opinion: a slow start is good game design. Level 1 before the cut, level 10 after it, same ship."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "none"
+ },
+ "verified": "run_cards.gd: 3 cards per level up (roll_offer), cards last for the flight (SaveManager.run_cards); level 10 = 9 picks: dmg 2, rate 2, spread 1, ricochet 2, nova 2 (csv RUNCARD_SPREAD_NAME 'Spread Shot', RICOCHET 'Ricochet Rounds', NOVA 'Nova Kills'); HUD shows LV + run_level (hud.gd:1100). Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_build.mp4 (Sentinel)."
+}

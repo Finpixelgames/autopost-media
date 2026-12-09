@@ -1,0 +1,25 @@
+{
+ "title": "Every Revealed Picture Ends Up On The Wall",
+ "platform_texts": {
+  "youtube": {
+   "title": "Every Revealed Picture Ends Up On The Wall",
+   "description": "Level coins go into the gallery. Each task adds one piece to the room, and the frames show the pictures you uncovered. 17 rooms in total. SANDROX: Sand Vacuum Puzzle on Google Play.\n\n#cozygames #decorating #satisfying #relaxinggames #homedecor #sandrox"
+  },
+  "instagram": {
+   "caption": "It started as an empty beach hut. A few levels later the walls were full of pictures that were once buried under sand. SANDROX gallery on Google Play.\n\n#cozygames #decorating #satisfying #relaxinggames #homedecor #sandrox"
+  }
+ },
+ "hashtags": [
+  "cozygames",
+  "decorating",
+  "satisfying",
+  "relaxinggames",
+  "homedecor",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "niche5"
+ },
+ "verified": "SANDROX 1.6.4 (36) otto gallery 2026-12-09: tasopolku -> GALLERY (gallery_panel.gd), tehtävät ostetaan järjestyksessä kolikoilla (_buy, sama kuin napin painallus), tavara laskeutuu + kimallus, tauluissa pelaajan paljastamat saman luvun kuvat. 17 huonetta (assets/gallery, docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa kolikoita lisätty, jotta koko huone ostetaan yhdellä kertaa (klippi nopeutettu)."
+}

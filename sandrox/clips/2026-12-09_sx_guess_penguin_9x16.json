@@ -1,0 +1,24 @@
+{
+ "title": "Who's Hiding Under The Snowflake?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Who's Hiding Under The Snowflake?",
+   "description": "Six arms of a snowflake first, then a spiral clears the rest. Guess who lives under there. SANDROX: Sand Vacuum Puzzle, free on Google Play.\n\n#christmas #winter #guessthepicture #satisfying #sandrox"
+  },
+  "instagram": {
+   "caption": "A snowflake in the sand and a very wintry guest underneath. Who did you guess? SANDROX on Google Play.\n\n#christmas #winter #guessthepicture #satisfying #sandrox"
+  }
+ },
+ "hashtags": [
+  "christmas",
+  "winter",
+  "guessthepicture",
+  "satisfying",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_penguin, taso 73 'PENGUIN'): imuri piirtää kuvion (lumihiutale (6 haaraa) + spiraali) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: Snow Trail -palkinnot SNOWMAN NOZZLE + CANDY CANE HOSE (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

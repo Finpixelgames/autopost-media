@@ -1,0 +1,23 @@
+{
+ "title": "He fought for his yogurt (and won)",
+ "platform_texts": {
+  "youtube": {
+   "title": "He fought for his yogurt (and won)",
+   "description": "Grumpy Gus wanted to know who ate his yogurt. Barista Bea had an answer he did not like, and his cane had the final say. In Pocket Brawlers: Idle House every argument between tenants turns into a brawl, and every brawl pays the rent. The game is still being tested, Google Play release later.\n\n#pocketbrawlers #gaming #mobilegame #indiegame #shorts"
+  },
+  "instagram": {
+   "caption": "Somebody ate Gus's yogurt. Bea says it was past the date. Gus settled it with a Cane Sweep and a speech bubble: that's for the yogurt. Pocket Brawlers: Idle House is on the way to Google Play.\n\n#pocketbrawlers #gaming #mobilegame #indiegame"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#gaming",
+  "#mobilegame",
+  "#indiegame"
+ ],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "broad3"
+ },
+ "verified": "riita house.gd:25 GRIPES ['WHO ATE MY YOGURT?', 'IT WAS EXPIRED']; voittorivi house.gd:47 WIN_LINES 'THAT'S FOR THE YOGURT' (peli arpoo rivin 35 %:lla, kuvauksessa valittu); Grumpy Gus erikoisliike CANE SWEEP roster.gd:44, Barista Bea roster.gd:58; nujakka house.gd start_standoff -> start_fight -> end_fight. Tallenne 2026-12-09_pb_yogurt.mp4 (Gus voitti, CANE SWEEP laukesi itsestään)."
+}

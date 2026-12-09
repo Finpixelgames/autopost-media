@@ -1,0 +1,18 @@
+{
+ "title": "The alien tenant's application was one sentence",
+ "platform_texts": {
+  "youtube": {
+   "title": "The alien tenant's application was one sentence",
+   "description": "Zorp from Space, legendary tenant. Application letter: \"Greetings. Take me to your landlord.\" Special move: Abduction. Argued about whose roof it is and won. Pocket Brawlers: Idle House is still in testing before Google Play."
+  },
+  "instagram": {
+   "caption": "An alien moved in. He argued about whose roof it is and used Abduction to settle it. Legendary tenant in Pocket Brawlers: Idle House, coming soon."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "none"
+ },
+ "verified": "Zorp from Space roster.gd:121 (rarity legend, erikoisliike ABDUCTION, hakemuskirje 'Greetings. Take me to your landlord.'); riita house.gd:40 GRIPES ['WHY ARE YOU ON MY ROOF?', 'WHY IS IT YOUR ROOF?']; hahmokortti ui.gd _draw_card (LEGENDARY, 5 taitoa). Tallenteen 2. otto (1. otossa Gus voitti, ei käytetty)."
+}

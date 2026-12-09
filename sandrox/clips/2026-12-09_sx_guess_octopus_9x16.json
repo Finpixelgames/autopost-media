@@ -1,0 +1,18 @@
+{
+ "title": "POV: The Spiral Starts With A Smile",
+ "platform_texts": {
+  "youtube": {
+   "title": "POV: The Spiral Starts With A Smile",
+   "description": "One spiral from the center outward, and a friendly face shows up first. Every level of SANDROX hides a different picture. Free on Google Play."
+  },
+  "instagram": {
+   "caption": "POV: you just meant to tidy the sand and now something is smiling back at you. SANDROX: Sand Vacuum Puzzle, free on Google Play."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "pov",
+  "hashtag_set": "none"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_octopus, taso 8 'OCTOPUS'): imuri piirtää kuvion (spiraali keskeltä ulos) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: KITTY-sarja (LIVE-sydämet) (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

@@ -1,0 +1,23 @@
+{
+ "title": "Teams: chat, crests and card requests",
+ "platform_texts": {
+  "youtube": {
+   "title": "Teams: chat, crests and card requests",
+   "description": "The Team tab in Cubbles: Bubble Cube Puzzle. Join a team or create one with your own crest, chat with your teammates, request a card you are missing and send your duplicates to others.\n\nThe game is in closed testing and launches on Google Play later.\n\n#gaming #mobilegame #indiegame #cubbles"
+  },
+  "instagram": {
+   "caption": "Missing one card for the album? Ask the team. Teams in Cubbles share a feed with chat and card requests, and climb their own leaderboard together. Closed test running now.\n\n#gaming #mobilegame #indiegame #cubbles"
+  }
+ },
+ "hashtags": [
+  "#gaming",
+  "#mobilegame",
+  "#indiegame",
+  "#cubbles"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "broad3"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): team_page.gd: My Team -banneri (vaakuna, jäsenet/50, sijoitus, pisteet, Team info), feed (liittymiset, chat, korttipyynnöt), Chat + Request a card (puuttuva kortti, 1 / 8 h), Send = lähetä ylimääräinen kortti (have >= 2); crest_editor Shape/Colors/Symbol/Frame. Kuvattu QA-tilassa (--qa, eristetty APPDATA, capture/menu_tour.gd): CubeNet.online() = false, joten ei verkkoa eikä kirjoituksia palvelimelle; Ranks/Team näyttävät pelin omaa esimerkkidataa (scripts/menu/demo_data.gd, keksityt nimet), pelaajan nimi testinimi Player2468. "
+}

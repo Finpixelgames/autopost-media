@@ -1,0 +1,18 @@
+{
+ "title": "Resurface The Ice | Your Hockey Career",
+ "platform_texts": {
+  "youtube": {
+   "title": "Resurface The Ice | Your Hockey Career",
+   "description": "New between periods: RESURFACE THE ICE. Drive the ice resurfacer around the rink from the game you just played, wipe every patch of snow off the minimap and get paid for clean ice."
+  },
+  "instagram": {
+   "caption": "Challenge: clean the whole rink in 60 seconds. The minimap won't let you hide a single snowy spot."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "none"
+ },
+ "verified": "1.0.44 (71576f6): resurfacer.gd DURATION 60 s, dirty ice shader + wet clean lane, minimap (MINI_CLEAN/DIRTY) shows every unclean spot; match_ui intermission button 'RESURFACE THE ICE' + 'UP TO $x' (periods 1-2, career games). Footage h_resurf from 71576f6 export, autopilot route from docs/mockups/resurface/test_resurf.gd.txt."
+}

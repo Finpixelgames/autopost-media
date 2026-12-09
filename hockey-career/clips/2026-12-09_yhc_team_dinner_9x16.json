@@ -1,0 +1,24 @@
+{
+ "title": "Rookie Pays The Bill | Your Hockey Career",
+ "platform_texts": {
+  "youtube": {
+   "title": "Rookie Pays The Bill | Your Hockey Career",
+   "description": "The captain books a holiday season team dinner at the steakhouse and the rookie pays, that is the rule. Pick how much to spend and watch the teammates bar move. Search Your Hockey Career on Google Play to try it.\n\n#wintergaming #hockeygame #yourhockeycareer #holidaygaming #sportsgame"
+  },
+  "instagram": {
+   "caption": "Year end team dinner checklist:\n1. Steakhouse booked\n2. Rookie pays\n3. Everyone orders the big one\nRookie life in Your Hockey Career.\n\n#wintergaming #holidaygaming #hockeygame #sportsgame #yourhockeycareer"
+  }
+ },
+ "hashtags": [
+  "wintergaming",
+  "holidaygaming",
+  "hockeygame",
+  "sportsgame",
+  "yourhockeycareer"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "invites.gd rookie_dinner 'Team dinner at the steakhouse. Rookie pays the bill, that's the rule.' answers 'Order whatever you want.' (-$900, Teammates +10), 'How about we split it?', 'I'm skipping it.'; footage h_invites (Hall, Captain). Winter/holiday only in text."
+}

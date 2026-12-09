@@ -1,0 +1,24 @@
+{
+ "title": "Laser vs Ice Asteroids | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Laser vs Ice Asteroids | Beyond Orbit",
+   "description": "Three winter details in the Aurora Expanse: snowfall drifting through space, asteroids made of ice, and three times as many Winter Trail gifts floating around. A green laser beam cracks the rocks open.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#winter #snow #spaceshooter #mobilegame #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Aurora Expanse checklist: snowfall, ice rocks, three times the gifts. Laser on.\n\n#winter #snow #spaceshooter #mobilegame #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "winter",
+  "snow",
+  "spaceshooter",
+  "mobilegame",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "biome_map.gd AURORA 6 (csv DISC_BIOME_AURORA 'Aurora Expanse'); asteroid.gd ice textures in Aurora (main.gd chunk_biome == AURORA); snow_layer.gd snowfall; csv WTRAIL_HOW_AURORA '3x in Aurora Expanse' = main.gd:1538 gift spawn chance x AURORA_GIFT_MULT 3.0 (more gifts, each still +1); weapon 2 Laser. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_ice.mp4 (Warden, laser)."
+}

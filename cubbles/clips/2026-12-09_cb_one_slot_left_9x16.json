@@ -1,0 +1,23 @@
+{
+ "title": "4 of 5 slots full, 5 blocks left",
+ "platform_texts": {
+  "youtube": {
+   "title": "4 of 5 slots full, 5 blocks left",
+   "description": "End of level 36 in Cubbles: Bubble Cube Puzzle. Five green blocks remain, the waiting slots fill one by one and glow red, then the last bubbles find their blocks just in time. If all five slots fill up, the level fails.\n\nThe game is in closed testing, launch on Google Play coming.\n\n#gaming #mobilegame #indiegame #cubbles"
+  },
+  "instagram": {
+   "caption": "Hot take: the ending is where these levels are won or lost. Five blocks left, one open slot, and a card at the finish. Cubbles is in closed testing before the Google Play release.\n\n#gaming #mobilegame #indiegame #cubbles"
+  }
+ },
+ "hashtags": [
+  "#gaming",
+  "#mobilegame",
+  "#indiegame",
+  "#cubbles"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "broad3"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): main.gd SLOTS 5, täysi = tappio (_finish_lap state fail); Hud.SlotGlow punainen syke kun 1 vapaa. Loki l36b: odotuspaikat 4/5 kohdasta 115.0, jäljellä 5 -> 0 (117.0), voitto 117.27; voittoikkunan kortti Cupcake (economy.json cards Sweet Treats)."
+}

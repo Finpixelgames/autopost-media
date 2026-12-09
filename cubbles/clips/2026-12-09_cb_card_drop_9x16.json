@@ -1,0 +1,24 @@
+{
+ "title": "Every win drops a card",
+ "platform_texts": {
+  "youtube": {
+   "title": "Every win drops a card",
+   "description": "Card collecting in Cubbles: Bubble Cube Puzzle: 1) from level 8 on, every win gives a card, 2) six albums with nine cards each (Sweet Treats, Under the Sea, Space Party, Garden, Toy Box, Pet Pals), 3) a full album pays out coins.\n\nClosed test now, Google Play launch later.\n\n#cardcollecting #collectibles #puzzlegame #cozygames #cutegames"
+  },
+  "instagram": {
+   "caption": "Win, card, win, card. Six albums to fill: Sweet Treats, Under the Sea, Space Party, Garden, Toy Box and Pet Pals. Cubbles is in closed testing ahead of its Google Play launch.\n\n#cardcollecting #collectibles #puzzlegame #cozygames #cutegames"
+  }
+ },
+ "hashtags": [
+  "#cardcollecting",
+  "#collectibles",
+  "#puzzlegame",
+  "#cozygames",
+  "#cutegames"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "niche5"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): profile._drop_card: jokainen voitto tasolta 8 alkaen pudottaa kortin; economy.json cards: 6 albumia x 9 (Sweet Treats, Under the Sea, Space Party, Garden, Toy Box, Pet Pals), täysi albumi = kolikkopalkinto. Voittoikkunat kuvattu: taso 12 Robot, HARD 30 Sunflower (+1 slot), taso 36 Cupcake, taso 61 Moon (NEW-merkki)."
+}

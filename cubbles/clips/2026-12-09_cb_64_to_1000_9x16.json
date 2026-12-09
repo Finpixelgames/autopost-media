@@ -1,0 +1,18 @@
+{
+ "title": "Level 1 vs level 161: 64 blocks to 1000",
+ "platform_texts": {
+  "youtube": {
+   "title": "Level 1 vs level 161: 64 blocks to 1000",
+   "description": "How the cube grows in Cubbles: Bubble Cube Puzzle. Level 1 starts with 4x4x4 (64 blocks), level 12 is 6x6x6, level 61 is 8x8x8 with ice and keys, level 150 is a Super Hard 9x9x9, and from level 161 the cube is 10x10x10, 1000 blocks.\n\nThe game is in closed testing on Android and will launch on Google Play."
+  },
+  "instagram": {
+   "caption": "It starts small. 64 blocks on level 1. Then the cube keeps growing until level 161 hands you 1000 of them. Cubbles, in closed testing now, Google Play release soon."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "none"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): levels.json n: taso 1 = 4, 12 = 6, 61 = 8, 150 = 9 (hard, Super Hard), 161 = 10; kuutioiden määrä n^3 (HUD 'left' alussa 64 / 216 / 512 / 729 / 1000)."
+}

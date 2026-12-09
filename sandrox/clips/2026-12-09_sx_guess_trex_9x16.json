@@ -1,0 +1,25 @@
+{
+ "title": "Name It Before The Third Stripe",
+ "platform_texts": {
+  "youtube": {
+   "title": "Name It Before The Third Stripe",
+   "description": "Vertical stripes, left to right, until the whole picture is uncovered. Most people need half the screen. Try to beat that. SANDROX: Sand Vacuum Puzzle on Google Play, free to play.\n\n#guessthepicture #satisfying #dinosaur #puzzlegame #relaxinggames #sandrox"
+  },
+  "instagram": {
+   "caption": "Challenge: pause the moment you know what it is, then check how much sand was still left. Screenshot or it didn't happen. SANDROX on Google Play.\n\n#guessthepicture #satisfying #dinosaur #puzzlegame #relaxinggames #sandrox"
+  }
+ },
+ "hashtags": [
+  "guessthepicture",
+  "satisfying",
+  "dinosaur",
+  "puzzlegame",
+  "relaxinggames",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "niche5"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_trex, taso 145 'T-REX'): imuri piirtää kuvion (pystyraidat vasemmalta oikealle) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: LADYBUG-sarja (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

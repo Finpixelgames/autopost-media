@@ -1,0 +1,25 @@
+{
+ "title": "New tenant moved in with 41 pigeons",
+ "platform_texts": {
+  "youtube": {
+   "title": "New tenant moved in with 41 pigeons",
+   "description": "Three things Pigeon Pete put in his application: 41 pigeons, they are his family, and they also fight. All true, his special move is called The Flock. Pocket Brawlers: Idle House is in closed testing for Google Play.\n\n#idlegame #pixelgame #pigeons #tenants #cozychaos #pocketbrawlers #shorts"
+  },
+  "instagram": {
+   "caption": "What Pigeon Pete brought when he moved in:\n1. 41 pigeons\n2. strong opinions about who feeds them\n3. a special move called The Flock\nPocket Brawlers: Idle House, headed for Google Play once testing ends.\n\n#idlegame #pixelgame #pigeons #tenants #cozychaos #pocketbrawlers"
+  }
+ },
+ "hashtags": [
+  "#idlegame",
+  "#pixelgame",
+  "#pigeons",
+  "#tenants",
+  "#cozychaos",
+  "#pocketbrawlers"
+ ],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "niche5"
+ },
+ "verified": "Pigeon Pete roster.gd:20 (rare, erikoisliike THE FLOCK, kirje 'I come with 41 pigeons. They are my family. They also fight.'); riita house.gd:28 GRIPES ['YOU FED MY PIGEON', 'IT LOOKED SAD'] (Pete sanoo 1.); hakemustaulu ui.gd _draw_apply, ACCEPT. Tallenteen 2. otto (1. otossa Gus voitti, ei käytetty); paneeli suljettu X:llä hyväksynnän jälkeen."
+}

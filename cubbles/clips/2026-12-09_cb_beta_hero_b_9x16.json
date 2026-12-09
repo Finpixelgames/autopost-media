@@ -1,0 +1,23 @@
+{
+ "title": "Beat level 10, keep this forever",
+ "platform_texts": {
+  "youtube": {
+   "title": "Beat level 10, keep this forever",
+   "description": "The Beta Hero pack in Cubbles: Bubble Cube Puzzle goes only to closed test players who pass level 10 before launch. Holographic hero, animated frame, glowing gold name, and no way to get it later. Not there yet? The game shows your progress toward level 10 once a day.\n\nSign up for the test: https://finpixelgames.github.io/cubbles?utm_source=youtube&utm_medium=social\n\n#gaming #mobilegame #betatest #cubbles"
+  },
+  "instagram": {
+   "caption": "Level 10 is the line. Pass it while Cubbles is still in testing and the Beta Hero pack stays on your profile after release. Miss the test and it is gone. Sign up: https://finpixelgames.github.io/cubbles?utm_source=instagram&utm_medium=social\n\n#gaming #mobilegame #betatest #cubbles"
+  }
+ },
+ "hashtags": [
+  "#gaming",
+  "#mobilegame",
+  "#betatest",
+  "#cubbles"
+ ],
+ "test": {
+  "caption_style": "statement",
+  "hashtag_set": "broad3"
+ },
+ "verified": "projects/cube-pop @ e515f75 (0.9.7 (11), alpha + internal 9.12.; BETA HERO commit b14bbb0, ei muita julkaisemattomia muutoksia): profile.gd BETA_LEVEL 10; beta_open() = economy.json pass.epoch tyhjä (testijakso, tuotantobuildiin asetetaan epoch -> ehto ei täyty enää kenellekään); beta_ready() = beta_open ja level > 10 (taso 10 voitettu) ja ei lunastettu; beta_claim() lisää omistettuihin avatar/frame/name_style 'hero' ja ottaa ne käyttöön, tallentuu save + pilvi -> säilyy tuotannossa; ei kaupasta eikä tasoilta. main.gd _maybe_beta_hero: käynnistyksessä (0.9 s, kutsu) ja tasolta paluun jälkeen (0.45 s, lunastus). menu.gd beta_hero(): lunastusikkuna 'Thank you for testing Cubbles!' + rivit Beta Hero character / Animated Beta Hero frame / Glowing hero name style + CLAIM; kutsuikkuna 'A reward only testers can get' + Pass level 10 during the test / Hero character, frame and name style / Never sold, never given again + LEVEL x / 10 -mittari. Nimityyli hero = NAME_SHADER mode 8. Kuvattu QA-tilassa (--qa, eristetty APPDATA, ei verkkoa, analytiikka pois), testinimi Player2468. Kuvaukset hero (kuten cb_beta_hero) + invite (taso 7: kutsuikkuna LEVEL 7 / 10 käynnistyksessä 1.0 s). A/B-koukkuvariantti cb_beta_hero:lle."
+}

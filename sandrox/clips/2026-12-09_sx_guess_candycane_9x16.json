@@ -1,0 +1,24 @@
+{
+ "title": "One Guess Before The Last Stripe",
+ "platform_texts": {
+  "youtube": {
+   "title": "One Guess Before The Last Stripe",
+   "description": "Diagonal stripes across the sand with a candy cane hose. Fitting, once you see the answer. SANDROX: Sand Vacuum Puzzle is free on Google Play.\n\n#christmas #winter #guessthepicture #puzzlegame #sandrox"
+  },
+  "instagram": {
+   "caption": "Holiday challenge: name it before the stripes cover the bottom corner. SANDROX, free on Google Play.\n\n#christmas #winter #guessthepicture #puzzlegame #sandrox"
+  }
+ },
+ "hashtags": [
+  "christmas",
+  "winter",
+  "guessthepicture",
+  "puzzlegame",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "seasonal"
+ },
+ "verified": "SANDROX 1.6.4 (36) koneella kaapattu 2026-12-09 (capture/director.gd otto g_candycane, taso 29 'CANDY CANE'): imuri piirtää kuvion (vinoraidat 45 astetta) oikeilla osoitinkutsuilla, kuva paljastuu hiekan alta, pelin oma REVEALED!-ruutu + kuvan nimi (reveal_result.gd). Ulkoasu: KITTY-suutin + Snow Trailin CANDY CANE HOSE (theme_sets.gd / snow_trail.gd). 'Every level hides a different picture' = levels.json 204 kuvaa, ei toistoa (docs/REVEAL_DESIGN_2026-12.md). Kuvauksessa imuteho nostettu niin, että kuvio kaivautuu kuvaan yhdellä vedolla (klippi nopeutettu)."
+}

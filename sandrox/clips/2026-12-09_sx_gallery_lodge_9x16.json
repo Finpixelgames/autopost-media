@@ -1,0 +1,33 @@
+{
+ "title": "How Cozy Can A Snow Lodge Get?",
+ "platform_texts": {
+  "youtube": {
+   "title": "How Cozy Can A Snow Lodge Get?",
+   "description": "Room 7 of the gallery goes from bare walls to a full winter lodge. The two frames show a penguin and an arctic fox revealed earlier in the sand. SANDROX: Sand Vacuum Puzzle on Google Play.\n\n#cozygames #satisfying #relaxinggames #oddlysatisfying #asmr #sandasmr #mobilegame #puzzlegame #indiegame #gaming #androidgames #gamedev #sandrox"
+  },
+  "instagram": {
+   "caption": "Fireplace, stockings, a fluffy armchair and a penguin on the wall. Would you spend the winter here?\n\n#cozygames #satisfying #relaxinggames #oddlysatisfying #asmr #sandasmr #mobilegame #puzzlegame #indiegame #gaming #androidgames #gamedev #guessthepicture #sandart"
+  }
+ },
+ "hashtags": [
+  "cozygames",
+  "satisfying",
+  "relaxinggames",
+  "oddlysatisfying",
+  "asmr",
+  "sandasmr",
+  "mobilegame",
+  "puzzlegame",
+  "indiegame",
+  "gaming",
+  "androidgames",
+  "gamedev",
+  "guessthepicture",
+  "sandart"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "mega"
+ },
+ "verified": "SANDROX 1.6.4 (36) otto gal_lodge 2026-12-09: galleria (gallery_panel.gd) SNOW LODGE (huone 7, 11 tehtävää, taulut: PENGUIN + ARCTIC FOX); tehtävät ostetaan järjestyksessä kolikoilla (_buy, sama kuin napin painallus), tavara laskeutuu + kimallus, valmis huone = ROOM COMPLETE!. Tauluissa saman luvun paljastetut kuvat (GalleryRooms.picture_for, levels.json). Kuvauksessa kolikoita lisätty ja aiemmat huoneet valmiina, klippi nopeutettu."
+}

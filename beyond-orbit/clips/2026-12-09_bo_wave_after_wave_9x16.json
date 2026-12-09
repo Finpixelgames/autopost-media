@@ -1,0 +1,23 @@
+{
+ "title": "They Keep Sending More | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "They Keep Sending More | Beyond Orbit",
+   "description": "Pirate squads in Beyond Orbit fly in formation around a lead ship, and the bigger ones are anchored by a mothership. This fight started with three fighters and ended with two motherships and twelve escorts.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#mobilegaming #androidgames #gamer #beyondorbit"
+  },
+  "instagram": {
+   "caption": "It started with three. Then six. Then fourteen, two motherships included. The Titan held the line.\n\n#mobilegaming #androidgames #gamer #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "mobilegaming",
+  "androidgames",
+  "gamer",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "broad3"
+ },
+ "verified": "main.gd _make_squad_leader_spawner (mothership=true anchors squad) + _make_enemy_spawner (formation); enemy.gd is_mothership. Waves in capture: leader+2, mothership+5, 2 x (mothership+6). ItemDatabase ship 8 'Titan'. Own capture 2026-12-09, BO 1.1.23 (79) code, isolated APPDATA, --qa, footage 2026-12-09_waves.mp4."
+}

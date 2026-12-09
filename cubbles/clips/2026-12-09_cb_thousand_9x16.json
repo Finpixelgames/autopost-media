@@ -1,0 +1,33 @@
+{
+ "title": "1000 cubes, one level (sped up)",
+ "platform_texts": {
+  "youtube": {
+   "title": "1000 cubes, one level (sped up)",
+   "description": "#satisfying #puzzlegame #cubbles\nA full 10x10x10 level in Cubbles: Bubble Cube Puzzle, 1000 blocks from the first bubble to the last, time lapse. The 10x10x10 cubes start at level 161.\n\nCurrently in closed testing on Android, coming to Google Play.\n\n#mobilegame #oddlysatisfying #3dpuzzle #indiegame #brainteaser #androidgames #indiedev #gamedev"
+  },
+  "instagram": {
+   "caption": "Unpopular opinion: the 1000 block levels are the calm ones. Whole 10x10x10 level, sped up. Cubbles is in closed testing, Google Play launch on the way.\n\n#satisfying #puzzlegame #mobilegame #cubbles #oddlysatisfying #3dpuzzle #indiegame #brainteaser #puzzle #androidgames #indiedev #gamedev #cozygames #satisfyingvideo"
+  }
+ },
+ "hashtags": [
+  "#satisfying",
+  "#puzzlegame",
+  "#mobilegame",
+  "#cubbles",
+  "#oddlysatisfying",
+  "#3dpuzzle",
+  "#indiegame",
+  "#brainteaser",
+  "#puzzle",
+  "#androidgames",
+  "#indiedev",
+  "#gamedev",
+  "#cozygames",
+  "#satisfyingvideo"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "mega"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): levels.json taso 161 n=10 -> 1000 kuutiota (HUD '1000 left'). Loki l161: voitto 171.73, kortti Parrot. Keskivaihe kuvattu 5x ja klipissä nopeutettu 14x (teksti TIME LAPSE)."
+}

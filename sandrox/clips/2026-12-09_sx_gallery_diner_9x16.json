@@ -1,0 +1,23 @@
+{
+ "title": "Empty Retro Diner To Finished Room",
+ "platform_texts": {
+  "youtube": {
+   "title": "Empty Retro Diner To Finished Room",
+   "description": "Room 11 of the SANDROX gallery. Bar stools, booths, a jukebox, a neon sign and four frames that show pictures revealed in the levels. SANDROX: Sand Vacuum Puzzle, free on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  },
+  "instagram": {
+   "caption": "Bare walls at first. Then a checkered floor, milkshakes, a jukebox and four framed pictures from earlier levels. The diner is done. SANDROX on Google Play.\n\n#gaming #mobilegame #indiegame #sandrox"
+  }
+ },
+ "hashtags": [
+  "gaming",
+  "mobilegame",
+  "indiegame",
+  "sandrox"
+ ],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "broad3"
+ },
+ "verified": "SANDROX 1.6.4 (36) otto gal_diner 2026-12-09: galleria (gallery_panel.gd) RETRO DINER (huone 11, 12 tehtävää, taulut: PIZZA, HOT DOG, APPLE, UNICORN); tehtävät ostetaan järjestyksessä kolikoilla (_buy, sama kuin napin painallus), tavara laskeutuu + kimallus, valmis huone = ROOM COMPLETE!. Tauluissa saman luvun paljastetut kuvat (GalleryRooms.picture_for, levels.json). Kuvauksessa kolikoita lisätty ja aiemmat huoneet valmiina, klippi nopeutettu."
+}

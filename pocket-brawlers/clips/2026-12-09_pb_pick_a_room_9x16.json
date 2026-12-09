@@ -1,0 +1,23 @@
+{
+ "title": "Sauna, dojo or laundry? Picking the next floor",
+ "platform_texts": {
+  "youtube": {
+   "title": "Sauna, dojo or laundry? Picking the next floor",
+   "description": "Building a new floor in Pocket Brawlers: Idle House: three room offers, pick one, pick a wallpaper, the boards come off and the house grows. Which one would you have picked? Coming to Google Play.\n\n#pocketbrawlers #gaming #mobilegames #indiedev #shorts"
+  },
+  "instagram": {
+   "caption": "Which one would you build? Sauna, dojo or laundry, three rare rooms in a single offer. Then the tenants test the new floor the only way they know. Pocket Brawlers: Idle House, Google Play soon.\n\n#pocketbrawlers #gaming #mobilegames #indiedev"
+  }
+ },
+ "hashtags": [
+  "#pocketbrawlers",
+  "#gaming",
+  "#mobilegames",
+  "#indiedev"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "broad3"
+ },
+ "verified": "rakennuspaneeli ui.gd (BUILD 5F, kolme huonetarjousta 'offer' ui.gd:2267, tapettivariantit ui.gd:2280, NEW OFFERS, BUILD <hinta>); tarjoukset sauna/dojo/laundry (RARE) asetettu kuvaukseen; rakennus -> banneri 'NEW FLOOR!' house.gd:520; riita house.gd:42 ['THIS IS MY FLOOR', 'THIS IS MY CEILING']. Skater Skye vs Barista Bea, Bea voitti."
+}

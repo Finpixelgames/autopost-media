@@ -1,0 +1,18 @@
+{
+ "title": "Coco vs Scarlett: no type edge",
+ "platform_texts": {
+  "youtube": {
+   "title": "Coco vs Scarlett: no type edge",
+   "description": "1. Both are Speed type, so damage is even. 2. Coco's Composure: +20 meter whenever she guards, Special Champagne Pop. 3. Scarlett's Femme Fatale boosts type advantage to 1.35x, which does nothing in a mirror. Special: Crimson Kiss.\n\nDownload TIER ONE free on Google Play."
+  },
+  "instagram": {
+   "caption": "Three facts, one question. Both Speed. Coco banks meter while guarding. Scarlett's passive needs a type edge she doesn't get here. So who wins?\n\nMirror matches await in TIER ONE on Google Play."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "list",
+  "hashtag_set": "none"
+ },
+ "verified": "Coco (id 58) speed, Composure 'Gains 20 meter whenever it guards.', special Champagne Pop; Scarlett (id 67) speed, Femme Fatale 'Type advantage deals 1.35x instead of 1.2x.', special Crimson Kiss; same type = type_mult 1.0 (fighter_type.dart multiplierAgainst). Art: game characters_fullbody."
+}

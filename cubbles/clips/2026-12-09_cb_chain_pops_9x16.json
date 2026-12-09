@@ -1,0 +1,18 @@
+{
+ "title": "11 pops from a single bubble",
+ "platform_texts": {
+  "youtube": {
+   "title": "11 pops from a single bubble",
+   "description": "Level 36 of Cubbles: Bubble Cube Puzzle. Line up a face full of one color and a single bubble keeps popping on its lap, with the pop sound rising each time. Eleven in one go here, then ten, nine and eleven again.\n\nClosed test running now, Google Play release on the way."
+  },
+  "instagram": {
+   "caption": "Turn the right face forward and one bubble clears a whole stripe. 11 pops in a single lap, sound on for the rising notes. Your best chain? Cubbles, closed testing before launch."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "none"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): main.gd _shoot: b['combo'] += 1 jokaisesta saman kierroksen poksahduksesta ja Sfx pop pitch = 2^(min((combo-1)*0.5, 7)/12) eli ääni nousee ketjussa; _finish_lap nollaa. Loki l36b: combo 1 -> 11 kohdassa 1.4-3.9 s (343 -> 332), 10 @6.3, 9 @9.5, 11 @12.3."
+}

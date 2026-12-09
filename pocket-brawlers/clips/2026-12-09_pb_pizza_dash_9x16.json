@@ -1,0 +1,25 @@
+{
+ "title": "Pick a tenant. Do they win the pizza?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Pick a tenant. Do they win the pizza?",
+   "description": "Pizza Rumble: a pizza lands in the house and every tenant on the nearby floors climbs, runs and dives into one giant pile. The winner gets the pizza, the house gets 30 seconds of bonus rent. Pocket Brawlers: Idle House, closed testing now, Google Play later.\n\n#idlegame #pixelart #pizza #chaos #tycoongame #pocketbrawlers #shorts"
+  },
+  "instagram": {
+   "caption": "Challenge: choose one tenant before the pile forms and follow them to the end. Pizza Rumble in Pocket Brawlers: Idle House, which comes to Google Play after testing.\n\n#idlegame #pixelart #pizza #chaos #tycoongame #pocketbrawlers"
+  }
+ },
+ "hashtags": [
+  "#idlegame",
+  "#pixelart",
+  "#pizza",
+  "#chaos",
+  "#tycoongame",
+  "#pocketbrawlers"
+ ],
+ "test": {
+  "caption_style": "challenge",
+  "hashtag_set": "niche5"
+ },
+ "verified": "Pizza Rumble house.gd:1237 (banneri 'PIZZA RUMBLE!', lähikerrosten asukkaat juoksevat ja kiipeävät yhteen kasaan), voittaja saa pizzan (pop 'PIZZA!' house.gd:1103) ja talo 30 s bonusvuokran; erikoisliikkeet HOT LATTE ja PURSE OF DOOM (Nana Gertrude roster.gd:8) laukesivat itsestään; häviäjän rivi 'I WANT A LAWYER' house.gd:48 LOSE_LINES (pelin oma arvonta). Kuvauksessa tapahtuma käynnistetty skriptillä."
+}

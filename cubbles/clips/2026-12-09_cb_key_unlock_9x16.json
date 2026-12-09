@@ -1,0 +1,32 @@
+{
+ "title": "Key first or locks first?",
+ "platform_texts": {
+  "youtube": {
+   "title": "Key first or locks first?",
+   "description": "#puzzlegame #satisfying #cubbles\nLock and key blocks in Cubbles: Bubble Cube Puzzle. A locked block stays put and blocks the row behind it until its key block pops, then all the locks of that pair open at once. Keys sit on the outer shell, locks deeper inside.\n\nTesting on Android right now, the Google Play launch comes next.\n\n#brainteaser #mobilegame #3dpuzzle #logicpuzzle #indiegame #androidgames"
+  },
+  "instagram": {
+   "caption": "Do you hunt the key first, or clear around the locks? One pop on the key block and every lock in its pair opens. Cubbles is in closed testing, the Google Play launch is close.\n\n#puzzlegame #satisfying #brainteaser #cubbles #mobilegame #3dpuzzle #logicpuzzle #puzzle #indiegame #androidgames #gamedev #cozygames #oddlysatisfying"
+  }
+ },
+ "hashtags": [
+  "#puzzlegame",
+  "#satisfying",
+  "#brainteaser",
+  "#cubbles",
+  "#mobilegame",
+  "#3dpuzzle",
+  "#logicpuzzle",
+  "#puzzle",
+  "#indiegame",
+  "#androidgames",
+  "#gamedev",
+  "#cozygames",
+  "#oddlysatisfying"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "mega"
+ },
+ "verified": "projects/cube-pop @ eb6a292 (0.9.6 (10), suljettu testi): docs/MECHANICS.md lukko + avain tasolta 61: lukittu kuutio ei poksahda ja estää rivin, avaimen poksahdus avaa parinsa kaikki lukot (cube_board opened[pair], main._shoot last_unlocked -> view.unlock + Sfx unlock). Loki l150z: lukot 4 -> 0, unlock pari 2 kohdassa 151.20 (oikea nopeus)."
+}

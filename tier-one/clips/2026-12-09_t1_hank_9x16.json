@@ -1,0 +1,18 @@
+{
+ "title": "He lost an eye. Not the fire.",
+ "platform_texts": {
+  "youtube": {
+   "title": "He lost an eye. Not the fire.",
+   "description": "Hank's final pro bout ended with one eye gone and his license soon after. Watching his son lace up for the first time pulled him back into the ring for one last challenge. Special move: Old School Haymaker.\n\nTIER ONE: a free fighter card game on Google Play."
+  },
+  "instagram": {
+   "caption": "Every comeback starts somewhere. For Hank it started in the doorway of his son's gym. One eye, no license, still swinging. Old School Haymaker is his Special and Old Leather shrugs off 12% of every strike.\n\nFind TIER ONE free on Google Play."
+  }
+ },
+ "hashtags": [],
+ "test": {
+  "caption_style": "story",
+  "hashtag_set": "none"
+ },
+ "verified": "characters.bio Hank (id 73): last pro fight cost an eye, then license, son's first steps brought the fire back, one last challenge for himself; fighter_type power; passive Old Leather 'Takes 12% less damage from strikes.'; special Old School Haymaker. Art: ComfyUI FLUX.2 Klein with characters_fullbody/hank.webp as reference."
+}

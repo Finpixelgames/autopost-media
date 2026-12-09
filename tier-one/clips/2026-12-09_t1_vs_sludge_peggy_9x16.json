@@ -1,0 +1,25 @@
+{
+ "title": "Hot take: the broom wins",
+ "platform_texts": {
+  "youtube": {
+   "title": "Hot take: the broom wins",
+   "description": "Sludge, Power: Ooze Body makes 12% of enemy strikes miss, Special Toxic Flood. Peggy, Technique: Broom Sweep throws deal 25% more damage, Special Broom Blitz. On paper Sludge has the type edge. Prove the broom wrong in the comments.\n\nArgue it out after a few rounds of TIER ONE, free on Google Play.\n\n#hottake #cardgames #versusbattle #fightinggames #gamedebate #tierone"
+  },
+  "instagram": {
+   "caption": "Unpopular opinion: Peggy cleans this up. Sludge has the type advantage and a slippery body, but those throws hit 25% harder. Who's with the broom?\n\nSettle it in TIER ONE, free on Google Play.\n\n#hottake #cardgames #versusbattle #fightinggames #gamedebate #tierone"
+  }
+ },
+ "hashtags": [
+  "hottake",
+  "cardgames",
+  "versusbattle",
+  "fightinggames",
+  "gamedebate",
+  "tierone"
+ ],
+ "test": {
+  "caption_style": "hot_take",
+  "hashtag_set": "niche5"
+ },
+ "verified": "Sludge (id 65) power, Ooze Body '12% of enemy strikes against it miss.', special Toxic Flood; Peggy (id 66) technique, Broom Sweep 'Throws deal 25% more damage.', special Broom Blitz; power beats technique 1.2x (217 type_mult). Art: game characters_fullbody."
+}
