@@ -1,0 +1,34 @@
+{
+ "title": "Even The Sun Goes Boom | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Even The Sun Goes Boom | Beyond Orbit",
+   "description": "Nothing in the sky is safe. Hit the sun enough times with the Planet Destroyer and it blows. New 3D look in Beyond Orbit.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#spaceshooter #mobilegame #indiegame #androidgames #scifi #spacegame #explosion #sun #satisfying #gaming #indiedev #3dgame #mobilegaming #shmup #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Even the sun goes boom. Which star would you take down first?\n\n#spaceshooter #mobilegame #indiegame #androidgames #scifi #spacegame #explosion #sun #satisfying #gaming #indiedev #3dgame #mobilegaming #shmup #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "spaceshooter",
+  "mobilegame",
+  "indiegame",
+  "androidgames",
+  "scifi",
+  "spacegame",
+  "explosion",
+  "sun",
+  "satisfying",
+  "gaming",
+  "indiedev",
+  "3dgame",
+  "mobilegaming",
+  "shmup",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "3d_explosions"
+ },
+ "verified": "BO 1.1.27 (83, production) owner recording 2026-12-14; planet.gd STAR_HITS=5 (star_hit); black hole = background visual only; see make_clips.py header; no 'free' wording"
+}

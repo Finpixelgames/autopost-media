@@ -1,0 +1,34 @@
+{
+ "title": "Flying Past A Black Hole | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "Flying Past A Black Hole | Beyond Orbit",
+   "description": "The black hole bends the starlight around it as the ship flies by. Part of the new 3D look in Beyond Orbit.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#spaceshooter #mobilegame #indiegame #androidgames #scifi #spacegame #blackhole #space #astronomy #gaming #gamedev #3dgraphics #spaceart #relaxing #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Flying past a black hole. How close would you dare to go?\n\n#spaceshooter #mobilegame #indiegame #androidgames #scifi #spacegame #blackhole #space #astronomy #gaming #gamedev #3dgraphics #spaceart #relaxing #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "spaceshooter",
+  "mobilegame",
+  "indiegame",
+  "androidgames",
+  "scifi",
+  "spacegame",
+  "blackhole",
+  "space",
+  "astronomy",
+  "gaming",
+  "gamedev",
+  "3dgraphics",
+  "spaceart",
+  "relaxing",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "3d_explosions"
+ },
+ "verified": "BO 1.1.27 (83, production) owner recording 2026-12-14; planet.gd STAR_HITS=5 (star_hit); black hole = background visual only; see make_clips.py header; no 'free' wording"
+}

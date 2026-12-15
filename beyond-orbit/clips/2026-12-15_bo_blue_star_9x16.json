@@ -1,0 +1,34 @@
+{
+ "title": "5 Shots, One Dead Star | Beyond Orbit",
+ "platform_texts": {
+  "youtube": {
+   "title": "5 Shots, One Dead Star | Beyond Orbit",
+   "description": "Every Planet Destroyer hit makes the star more unstable. The fifth one ends it. New 3D look in Beyond Orbit.\n\nBeyond Orbit is on Google Play: search Beyond Orbit.\n\n#spaceshooter #mobilegame #indiegame #androidgames #scifi #spacegame #supernova #explosion #space #gaming #gamedev #3dgraphics #mobilegaming #starship #beyondorbit"
+  },
+  "instagram": {
+   "caption": "Five hits. That is all a star can take. Would you blow it up or leave it shining?\n\n#spaceshooter #mobilegame #indiegame #androidgames #scifi #spacegame #supernova #explosion #space #gaming #gamedev #3dgraphics #mobilegaming #starship #beyondorbit"
+  }
+ },
+ "hashtags": [
+  "spaceshooter",
+  "mobilegame",
+  "indiegame",
+  "androidgames",
+  "scifi",
+  "spacegame",
+  "supernova",
+  "explosion",
+  "space",
+  "gaming",
+  "gamedev",
+  "3dgraphics",
+  "mobilegaming",
+  "starship",
+  "beyondorbit"
+ ],
+ "test": {
+  "caption_style": "question",
+  "hashtag_set": "3d_explosions"
+ },
+ "verified": "BO 1.1.27 (83, production) owner recording 2026-12-14; planet.gd STAR_HITS=5 (star_hit); black hole = background visual only; see make_clips.py header; no 'free' wording"
+}
